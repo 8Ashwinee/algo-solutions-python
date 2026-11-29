@@ -208,7 +208,7 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 | Kids With the Greatest Number of Candies | python | [practice148.py](solutions/python/practice148.py) | Complete |
 | Largest Number At Least Twice of Others | python | [practice108.py](solutions/python/practice108.py) | Complete |
 | Largest Number At Least Twice of Others | python | [practice61.py](solutions/python/practice61.py) | Complete |
-| Largest Prime Factor | python | [practice439.py](solutions/python/practice439.py) | In Progress / Needs Work |
+| Largest Prime Factor | python | [practice439.py](solutions/python/practice439.py) | Complete |
 | Left and Right Sum Differences | python | [practice145.py](solutions/python/practice145.py) | Complete |
 | Maximum 69 Number | python | [practice323.py](solutions/python/practice323.py) | Incomplete Header (Note or Topic (missing)) |
 | Minimum Bit Flips to Convert Number | python | [practice183.py](solutions/python/practice183.py) | Complete |
@@ -533,7 +533,7 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 124
+**Total needing attention:** 123
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -634,7 +634,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Sum of Even and Odd Numbers | python | [practice419.py](solutions/python/practice419.py) | Incomplete Header (Source (blank)) |
 | Sum of Multiples of 3 and 5 | python | [practice42.py](solutions/python/practice42.py) | Incomplete Header (Source (blank)) |
 | Zigzag Conversion | python | [practice422.py](solutions/python/practice422.py) | In Progress / Needs Work |
-| Largest Prime Factor | python | [practice439.py](solutions/python/practice439.py) | In Progress / Needs Work |
 | Rotate List by N Steps | python | [practice47.py](solutions/python/practice47.py) | Incomplete Header (Source (blank)) |
 | String Unscrambling | python | [practice48.py](solutions/python/practice48.py) | Incomplete Header (Source (blank)) |
 | Singly Linked List Implementation | python | [practice49.py](solutions/python/practice49.py) | Incomplete Header (Source (blank)) |
