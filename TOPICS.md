@@ -7,13 +7,13 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 
 ## Categories
 
-- [Array](#array) (116)
+- [Array](#array) (115)
 - [Dynamic Programming](#dynamic-programming) (4)
 - [Graph](#graph) (1)
 - [Hash Map / Set](#hash-map--set) (7)
 - [Math](#math) (89)
 - [Sorting & Search](#sorting--search) (12)
-- [String](#string) (108)
+- [String](#string) (109)
 - [Tree](#tree) (4)
 - [Unclassified](#unclassified) (128)
 
@@ -128,7 +128,6 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 | Sum of Variable Length Subarrays | python | [practice235.py](solutions/python/practice235.py) | Complete |
 | Trapping Rain Water | python | [practice423.py](solutions/python/practice423.py) | Complete |
 | Two Sum | cpp | [practice1.cpp](solutions/cpp/practice1.cpp) | Complete |
-| Two Sum | haskell | [practice1.hs](solutions/haskell/practice1.hs) | Incomplete Header (Note or Topic (missing)) |
 | Two Sum | java | [practice2.java](solutions/java/practice2.java) | Complete |
 | Two Sum | javascript | [practice3.js](solutions/javascript/practice3.js) | Complete |
 | Two Sum | python | [practice124.py](solutions/python/practice124.py) | Complete |
@@ -288,6 +287,7 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 | Buddy Strings | python | [practice59.py](solutions/python/practice59.py) | Complete |
 | Buddy Strings Challenge | python | [practice107.py](solutions/python/practice107.py) | Complete |
 | Build Tower | python | [practice432.py](solutions/python/practice432.py) | Complete |
+| Calculate Digit Sum of a String | haskell | [practice1.hs](solutions/haskell/practice1.hs) | Complete |
 | Calculate Percentage of Letter in String | python | [practice102.py](solutions/python/practice102.py) | Incomplete Header (Note or Topic (missing)) |
 | CamelCase | python | [practice382.py](solutions/python/practice382.py) | Incomplete Header (Note or Topic (missing)) |
 | Character Frequency Counter | python | [practice415.py](solutions/python/practice415.py) | Incomplete Header (Note or Topic (missing)) |
@@ -534,11 +534,10 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 121
+**Total needing attention:** 120
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
-| Two Sum | haskell | [practice1.hs](solutions/haskell/practice1.hs) | Incomplete Header (Note or Topic (missing)) |
 | Binary Search | java | [practice5.java](solutions/java/practice5.java) | In Progress / Needs Work |
 | Group Anagrams | javascript | [practice4.js](solutions/javascript/practice4.js) | In Progress / Needs Work |
 | Merge Intervals | javascript | [practice7.js](solutions/javascript/practice7.js) | In Progress / Needs Work |
