@@ -4,6 +4,7 @@
 # Note: Checks whether a number is prime using optimized trial division.
 
 def is_prime(n):
+    """Return True if n is a prime number, otherwise False."""
     if n <= 1:
         return False
     elif n == 2:

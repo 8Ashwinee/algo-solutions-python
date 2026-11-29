@@ -3,6 +3,7 @@
 # Note: Checks whether the second array contains the squares of all elements in the first array, preserving duplicate counts regardless of order.
 from collections import Counter
 def comp(array1, array2):
+    """Return True if array2 contains the squared elements of array1 with matching counts."""
     if array1 is None or array2 is None:
         return False
     # Compare the whole multiset of squares, not just the number of matches:

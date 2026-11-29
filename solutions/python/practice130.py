@@ -4,7 +4,7 @@
 # Time: O(n log n) for sorting, followed by an O(n) scan.
 
 def merge_intervals(intervals):
-
+    """Merge all overlapping intervals and return the resulting sorted list."""
     sorted_intervals = sorted(intervals, key=lambda x: x[0])
 
     merge_intervals = [sorted_intervals[0]]
