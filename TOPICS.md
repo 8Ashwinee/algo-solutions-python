@@ -131,7 +131,7 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 | Two Sum | haskell | [practice1.hs](solutions/haskell/practice1.hs) | Incomplete Header (Note or Topic (missing)) |
 | Two Sum | java | [practice2.java](solutions/java/practice2.java) | Complete |
 | Two Sum | javascript | [practice3.js](solutions/javascript/practice3.js) | Complete |
-| Two Sum | python | [practice124.py](solutions/python/practice124.py) | Incomplete Header (Note or Topic (missing)) |
+| Two Sum | python | [practice124.py](solutions/python/practice124.py) | Complete |
 | Two Sum | python | [practice248.py](solutions/python/practice248.py) | Complete |
 | Two Sum | python | [practice53.py](solutions/python/practice53.py) | Complete |
 | Two Sum | typescript | [practice2.ts](solutions/typescript/practice2.ts) | Complete |
@@ -534,7 +534,7 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 122
+**Total needing attention:** 121
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -552,7 +552,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Even Fibonacci Numbers Sum | python | [practice120.py](solutions/python/practice120.py) | Incomplete Header (Note or Topic (missing)) |
 | Keypad Phone Simulator | python | [practice122.py](solutions/python/practice122.py) | Incomplete Header (Source (blank)) |
 | 1000-digit Fibonacci Number | python | [practice123.py](solutions/python/practice123.py) | Incomplete Header (Note or Topic (missing)) |
-| Two Sum | python | [practice124.py](solutions/python/practice124.py) | Incomplete Header (Note or Topic (missing)) |
 | Spiral Matrix 2 | python | [practice126.py](solutions/python/practice126.py) | Incomplete Header (Note or Topic (missing)) |
 | Permutation Sequence | python | [practice127.py](solutions/python/practice127.py) | Incomplete Header (Note or Topic (missing)) |
 | Insert Interval | python | [practice129.py](solutions/python/practice129.py) | Incomplete Header (Note or Topic (missing)) |
