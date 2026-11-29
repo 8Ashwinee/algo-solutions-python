@@ -2,7 +2,7 @@
 # Source: https://projecteuler.net/problem=2
 
 def fibonacciEvenSum(limit):
-    
+    """Return the sum of even Fibonacci numbers not greater than limit."""
     total = 0
     a, b = 0, 1
 
