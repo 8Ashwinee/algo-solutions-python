@@ -1,9 +1,12 @@
+{-# LANGUAGE CPP #-}
 -- Tests for solutions/haskell/practice1.hs (Calculate Digit Sum of a String)
--- Load in GHCi: :load solutions/haskell/practice1.hs tests/haskell/test_practice1.hs
+-- Run: runghc tests/haskell/test_practice1.hs
 module Main where
 
 import Control.Monad (unless)
 import System.Exit (exitFailure)
+
+#include "../../solutions/haskell/practice1.hs"
 
 assertEqual :: (Eq a, Show a) => String -> a -> a -> IO ()
 assertEqual label expected actual =
