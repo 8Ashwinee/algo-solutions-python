@@ -1,7 +1,9 @@
 # Problem: Two Sum
 # Source: https://leetcode.com/problems/two-sum/
+# Topic: Hash Table, Arrays
 
 def twoSum(arr, target):
+    """Return the indices of two numbers that add up to target, or [] if none."""
 
     seen = {}
 
