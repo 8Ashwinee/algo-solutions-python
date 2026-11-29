@@ -93,6 +93,7 @@ def totalNQueens(n):
 # bitmask operations rather than O(N) board scans per candidate.
 
 def totalNQueens(n):
+    """Count valid n-queens placements using column and diagonal bitmasks."""
     if n < 0:
         raise ValueError("n must be non-negative")
 
