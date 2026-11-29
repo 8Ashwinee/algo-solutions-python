@@ -1,22 +1,23 @@
 # Problem: Zigzag Conversion
 # Source: https://leetcode.com/problems/zigzag-conversion/
 # Topic: String
-# Status: IN PROGRESS
+# Status: ✅ Done
 
 def convert(s, numRows):
-    if numRows == 1:
+    """Write s in a zigzag across numRows rows, then read the rows top to bottom."""
+    if numRows <= 1 or len(s) <= numRows:
         return s
 
     rows = [""] * numRows
     cur_row = 0
-    going_down = False
+    direction = 1
 
     for c in s:
         rows[cur_row] += c
         if cur_row == numRows - 1:
-            going_down = False
-        else:
-            going_down = True
-        cur_row += 1 if going_down else -1
+            direction = -1
+        elif cur_row == 0:
+            direction = 1
+        cur_row += direction
 
     return "".join(rows)

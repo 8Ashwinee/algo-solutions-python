@@ -1,4 +1,3 @@
-# Note: solutions/python/practice422.py is currently marked IN PROGRESS.
 import os
 import sys
 import unittest
@@ -15,8 +14,14 @@ class ZigzagConversionTest(unittest.TestCase):
 
     def test_single_row(self):
         self.assertEqual(convert("A", 1), "A")
+        self.assertEqual(convert("ABCD", 1), "ABCD")
 
+    def test_two_rows(self):
+        self.assertEqual(convert("ABCDEF", 2), "ACEBDF")
 
-if __name__ == "__main__":
-    unittest.main()
+    def test_more_rows_than_characters(self):
+        self.assertEqual(convert("AB", 5), "AB")
+        self.assertEqual(convert("", 3), "")
 
+    def test_direction_reverses_at_both_ends(self):
+        self.assertEqual(convert("ABCDE", 3), "AEBDC")
