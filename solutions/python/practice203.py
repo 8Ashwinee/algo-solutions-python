@@ -12,6 +12,7 @@ from datetime import datetime
 
 # Complete the time_delta function below.
 def time_delta(t1, t2):
+    """Return the absolute difference in seconds between two timestamps as a string."""
     t_1 = datetime.strptime(t1, '%a %d %b %Y %H:%M:%S %z')
     t_2 = datetime.strptime(t2, '%a %d %b %Y %H:%M:%S %z')
     return str(abs(int((t_1 - t_2).total_seconds())))
