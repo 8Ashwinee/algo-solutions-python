@@ -5,18 +5,9 @@ from collections import Counter
 def comp(array1, array2):
     if array1 is None or array2 is None:
         return False
-    counter = Counter(array1)
-    res = 0
-    for key, rept in counter.items():
-        i = 0
-        temp = key ** 2
-        found = 0
-        while i < len(array2) and found < rept:
-            if array2[i] == temp:
-                found += 1
-            i += 1
-        res += found
-    return res == len(array2)
+    # Compare the whole multiset of squares, not just the number of matches:
+    # [1, 2, 3] vs [1, 9] must be false even though two values line up.
+    return Counter(x ** 2 for x in array1) == Counter(array2)
 
 print(comp([1, 2, 3, 2], \
            [1, 4, 9, 4])) # True
