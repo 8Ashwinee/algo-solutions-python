@@ -44,7 +44,7 @@ void calc_placements(char board[9][9], int row, int n, int *count) {
 }
 
 int totalNQueens(int n) {
-	char board[9][9]; // n is at most 9 by the problem description
+	char board[9][9] = {0}; // n is at most 9 by the problem description
 	int count = 0;
 	calc_placements(board, 0, n, &count);
 	return count;
