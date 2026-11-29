@@ -203,6 +203,35 @@ def run_haskell(test_file: Path) -> tuple[bool, str]:
     return code == 0, out
 
 
+def run_go(test_file: Path) -> tuple[bool, str]:
+    stem = test_file.stem[len("test_"):]
+    solution_file = REPO_ROOT / "solutions" / "go" / f"{stem}.go"
+    test_src = test_file.read_text(encoding="utf-8-sig", errors="replace")
+    uses_testing_pkg = "testing.T" in test_src or "testing.B" in test_src
+    references_solution_path = "solutions/go/" in test_src or f"{stem}.go" in test_src
+
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp_path = Path(tmp)
+        (tmp_path / "go.mod").write_text("module leetcode_test\n\ngo 1.22\n", encoding="utf-8")
+
+        if solution_file.is_file() and not references_solution_path:
+            sol_src = solution_file.read_text(encoding="utf-8-sig", errors="replace")
+            has_sol_main = re.search(r"\bfunc\s+main\s*\(", sol_src) is not None
+            if uses_testing_pkg or not has_sol_main:
+                (tmp_path / solution_file.name).write_text(sol_src, encoding="utf-8")
+
+        if uses_testing_pkg:
+            (tmp_path / f"{stem}_test.go").write_text(test_src, encoding="utf-8")
+            code, out = _run(["go", "test", "-v", "."], cwd=tmp_path)
+            return code == 0, out
+
+        (tmp_path / test_file.name).write_text(test_src, encoding="utf-8")
+        cwd = REPO_ROOT if references_solution_path else tmp_path
+        target = str(test_file) if references_solution_path else "."
+        code, out = _run(["go", "run", target], cwd=cwd)
+        return code == 0, out
+
+
 RUNNERS: dict[str, callable] = {
     "python":     run_python,
     "javascript": run_javascript,
@@ -211,6 +240,7 @@ RUNNERS: dict[str, callable] = {
     "cpp":        run_cpp,
     "c":          run_c,
     "haskell":    run_haskell,
+    "go":         run_go,
 }
 
 
