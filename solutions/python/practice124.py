@@ -2,6 +2,7 @@
 # Source: https://leetcode.com/problems/two-sum/
 
 def twoSum(arr, target):
+    """Return the indices of two numbers that add up to target, or [] if none."""
 
     seen = {}
 
