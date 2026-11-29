@@ -12,3 +12,5 @@ def dayOfProgrammer(year):
     
     if year == 1918:
         days -= 13
+
+    return f"{256 - days}.09.{year}"
