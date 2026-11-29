@@ -28,7 +28,7 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 | Best Time to Buy and Sell Stock | java | [practice3.java](solutions/java/practice3.java) | Complete |
 | Best Time to Buy and Sell Stock | python | [practice32.py](solutions/python/practice32.py) | Complete |
 | Best Time to Buy and Sell Stock | typescript | [practice3.ts](solutions/typescript/practice3.ts) | Complete |
-| Binary Search | java | [practice5.java](solutions/java/practice5.java) | In Progress / Needs Work |
+| Binary Search | java | [practice5.java](solutions/java/practice5.java) | Complete |
 | Check if All Arrays Have Same Elements | python | [practice80.py](solutions/python/practice80.py) | Incomplete Header (Source (blank)) |
 | Circular Array Rotation | python | [practice331.py](solutions/python/practice331.py) | Complete |
 | Contains Duplicate | java | [practice4.java](solutions/java/practice4.java) | Complete |
@@ -534,11 +534,10 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 119
+**Total needing attention:** 118
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
-| Binary Search | java | [practice5.java](solutions/java/practice5.java) | In Progress / Needs Work |
 | Group Anagrams | javascript | [practice4.js](solutions/javascript/practice4.js) | In Progress / Needs Work |
 | Merge Intervals | javascript | [practice7.js](solutions/javascript/practice7.js) | In Progress / Needs Work |
 | Calculate Alternating Digit Sum | python | [practice101.py](solutions/python/practice101.py) | Incomplete Header (Note or Topic (missing)) |
