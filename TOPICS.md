@@ -172,7 +172,7 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 | 10,001st Prime | python | [practice73.py](solutions/python/practice73.py) | Complete |
 | 1000-digit Fibonacci Number | python | [practice123.py](solutions/python/practice123.py) | Incomplete Header (Note or Topic (missing)) |
 | 4Sum | python | [practice224.py](solutions/python/practice224.py) | Complete |
-| A Number After a Double Reversal | python | [practice100.py](solutions/python/practice100.py) | Incomplete Header (Note or Topic (missing)) |
+| A Number After a Double Reversal | python | [practice100.py](solutions/python/practice100.py) | Complete |
 | Add Two Numbers | python | [practice125.py](solutions/python/practice125.py) | Complete |
 | Add Two Numbers | python | [practice37.py](solutions/python/practice37.py) | Complete |
 | Alternating Digit Sum | python | [practice30.py](solutions/python/practice30.py) | Complete |
@@ -534,7 +534,7 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 123
+**Total needing attention:** 122
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -542,7 +542,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Binary Search | java | [practice5.java](solutions/java/practice5.java) | In Progress / Needs Work |
 | Group Anagrams | javascript | [practice4.js](solutions/javascript/practice4.js) | In Progress / Needs Work |
 | Merge Intervals | javascript | [practice7.js](solutions/javascript/practice7.js) | In Progress / Needs Work |
-| A Number After a Double Reversal | python | [practice100.py](solutions/python/practice100.py) | Incomplete Header (Note or Topic (missing)) |
 | Calculate Alternating Digit Sum | python | [practice101.py](solutions/python/practice101.py) | Incomplete Header (Note or Topic (missing)) |
 | Calculate Percentage of Letter in String | python | [practice102.py](solutions/python/practice102.py) | Incomplete Header (Note or Topic (missing)) |
 | Multiply Two Strings | python | [practice104.py](solutions/python/practice104.py) | Incomplete Header (Note or Topic (missing)) |
