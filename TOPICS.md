@@ -387,7 +387,7 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 | Word Order | python | [practice204.py](solutions/python/practice204.py) | Complete |
 | Word Pattern | python | [practice44.py](solutions/python/practice44.py) | Complete |
 | Words Score | python | [practice205.py](solutions/python/practice205.py) | Complete |
-| Zigzag Conversion | python | [practice422.py](solutions/python/practice422.py) | In Progress / Needs Work |
+| Zigzag Conversion | python | [practice422.py](solutions/python/practice422.py) | Complete |
 
 ## Tree
 
@@ -534,7 +534,7 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 120
+**Total needing attention:** 119
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -631,7 +631,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Rank Records | python | [practice418.py](solutions/python/practice418.py) | Incomplete Header (Source (blank)) |
 | Sum of Even and Odd Numbers | python | [practice419.py](solutions/python/practice419.py) | Incomplete Header (Source (blank)) |
 | Sum of Multiples of 3 and 5 | python | [practice42.py](solutions/python/practice42.py) | Incomplete Header (Source (blank)) |
-| Zigzag Conversion | python | [practice422.py](solutions/python/practice422.py) | In Progress / Needs Work |
 | Rotate List by N Steps | python | [practice47.py](solutions/python/practice47.py) | Incomplete Header (Source (blank)) |
 | String Unscrambling | python | [practice48.py](solutions/python/practice48.py) | Incomplete Header (Source (blank)) |
 | Singly Linked List Implementation | python | [practice49.py](solutions/python/practice49.py) | Incomplete Header (Source (blank)) |
