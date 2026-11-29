@@ -1,6 +1,6 @@
-// Valid Parentheses
-// https://leetcode.com/problems/valid-parentheses/
-// Go implementation using a stack
+//Problem: Valid Parentheses
+//Source: https://leetcode.com/problems/valid-parentheses/
+//Note: Go implementation using a stack
 
 package main
 
