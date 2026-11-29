@@ -15,7 +15,7 @@ class FizzBuzzPlusPlusTest(unittest.TestCase):
         )
         res3 = fizzbuzz_plusplus([2, 3, 5], ["Fizz", "Buzz", "Bang"])
         self.assertEqual(len(res3), 30)
-        self.assertEqual(res3[:15], [1, "Fizz", "Buzz", "Fizz", "Bang", "FizzBuzz", 7, "Fizz", "Buzz", "FizzBang", 11, "Fizz", 13, "FizzBuzz", "Bang"])
+        self.assertEqual(res3[:15], [1, "Fizz", "Buzz", "Fizz", "Bang", "FizzBuzz", 7, "Fizz", "Buzz", "FizzBang", 11, "FizzBuzz", 13, "Fizz", "BuzzBang"])
         self.assertEqual(res3[-1], "FizzBuzzBang")
 
     def test_four_divisors_length(self):
