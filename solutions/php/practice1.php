@@ -29,6 +29,7 @@ class Solution {
     function alternateDigitSum($n) {
 		$DigitPerPlacementValue = 0;
         $currentSign = +1;
+        $solution = 0;
         for ($i = $this->getDigitsNum($n) - 1; $i >= 0; $i--) {
             $d = $n / 10 ** $i;
 
