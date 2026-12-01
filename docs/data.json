@@ -5314,5 +5314,16 @@
       "Stack & Queue"
     ],
     "path": "solutions/go/practice1.go"
+  },
+  {
+    "name": "practice1",
+    "language": "php",
+    "filename": "practice1.php",
+    "problem": "Alternating Digit Sum",
+    "source": "https://leetcode.com/problems/alternating-digit-sum/description/",
+    "topics": [
+      "Math"
+    ],
+    "path": "solutions/php/practice1.php"
   }
 ]
