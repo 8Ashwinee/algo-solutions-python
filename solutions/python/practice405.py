@@ -4,6 +4,7 @@
 from collections import deque
 
 def bfs(grid, seen, r, c, row, column):
+    """Use BFS to visit all connected land cells ('1') starting from a given cell."""
     dir = [(0, 1), (0, -1), (1, 0), (-1, 0)]
     queue = deque([(r, c)])
     seen.add((r, c))
