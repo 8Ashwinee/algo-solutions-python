@@ -57,7 +57,7 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 | Largest Local Values in a Matrix | python | [practice151.py](solutions/python/practice151.py) | Complete |
 | Longest Consecutive Sequence | cpp | [practice5.cpp](solutions/cpp/practice5.cpp) | Complete |
 | Longest Subarray with Sum K | python | [practice349.py](solutions/python/practice349.py) | Complete |
-| Longest Subarray with Sum K | python | [practice406.py](solutions/python/practice406.py) | Complete |
+| Longest Subarray with Sum K | python | [practice406.py](solutions/python/practice406.py) | Incomplete Header (Source (missing)) |
 | Longest Subarray With Sum Less Than or Equal to S | python | [practice140.py](solutions/python/practice140.py) | Incomplete Header (Source (blank)) |
 | Majority Element | python | [practice142.py](solutions/python/practice142.py) | Complete |
 | Matrix Diagonal Sum | python | [practice261.py](solutions/python/practice261.py) | Complete |
@@ -303,7 +303,7 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 | Count Binary Substrings | python | [practice275.py](solutions/python/practice275.py) | Complete |
 | Count CamelCase Words | python | [practice112.py](solutions/python/practice112.py) | Complete |
 | Count Capital Letters in String | python | [practice4.py](solutions/python/practice4.py) | Incomplete Header (Source (blank)) |
-| Count Even Letters | python | [practice345.py](solutions/python/practice345.py) | Complete |
+| Count Even Letters | python | [practice345.py](solutions/python/practice345.py) | Incomplete Header (Source (blank)) |
 | Counting Words With a Given Prefix | python | [practice325.py](solutions/python/practice325.py) | Incomplete Header (Note or Topic (missing)) |
 | Create Phone Number | python | [practice40.py](solutions/python/practice40.py) | Complete |
 | Data Reverse | python | [practice217.py](solutions/python/practice217.py) | Complete |
@@ -378,7 +378,7 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 | Valid Parentheses | python | [practice45.py](solutions/python/practice45.py) | Complete |
 | Valid Parentheses | python | [practice71.py](solutions/python/practice71.py) | Complete |
 | Valid Parentheses | typescript | [practice1.ts](solutions/typescript/practice1.ts) | Complete |
-| Valid Phone Number | python | [practice380.py](solutions/python/practice380.py) | Complete |
+| Valid Phone Number | python | [practice380.py](solutions/python/practice380.py) | Incomplete Header (Source (blank)) |
 | Vowel and Consonant Counter | python | [practice355.py](solutions/python/practice355.py) | Incomplete Header (Source (blank)) |
 | Vowel Recognition | python | [practice168.py](solutions/python/practice168.py) | Complete |
 | Weighted Word Mapping | python | [practice313.py](solutions/python/practice313.py) | Complete |
@@ -404,7 +404,7 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 | Problem | Language | File | Status |
 |---|---|---|---|
 | ACM ICPC Team | python | [practice358.py](solutions/python/practice358.py) | Incomplete Header (Note or Topic (missing)) |
-| Add Fractions | python | [practice374.py](solutions/python/practice374.py) | Complete |
+| Add Two Fractions | python | [practice374.py](solutions/python/practice374.py) | Complete |
 | Angry Professor | python | [practice289.py](solutions/python/practice289.py) | Complete |
 | Append and Delete | python | [practice291.py](solutions/python/practice291.py) | Complete |
 | Are they the "same"? | python | [practice196.py](solutions/python/practice196.py) | Complete |
@@ -427,7 +427,7 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 | Combinations | python | [practice363.py](solutions/python/practice363.py) | Incomplete Header (Note or Topic (missing)) |
 | Company Logo | python | [practice171.py](solutions/python/practice171.py) | Complete |
 | Container With Most Water | python | [practice412.py](solutions/python/practice412.py) | Complete |
-| Cookies | python | [practice395.py](solutions/python/practice395.py) | Complete |
+| Cookies | python | [practice395.py](solutions/python/practice395.py) | Incomplete Header (Source (blank)) |
 | Count and Say | python | [practice315.py](solutions/python/practice315.py) | Complete |
 | Count Asterisks | python | [practice150.py](solutions/python/practice150.py) | Complete |
 | Count Good Triplets | python | [practice188.py](solutions/python/practice188.py) | Complete |
@@ -494,7 +494,7 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 | N-Queens II (count solutions) | python | [practice1.py](solutions/python/practice1.py) | Complete |
 | Nearest Value | python | [practice74.py](solutions/python/practice74.py) | Complete |
 | Not In Place | python | [practice308.py](solutions/python/practice308.py) | Incomplete Header (Source (blank)) |
-| Pair of Gloves | python | [practice385.py](solutions/python/practice385.py) | Complete |
+| Pair of Gloves | python | [practice385.py](solutions/python/practice385.py) | Incomplete Header (Source (blank)) |
 | Permutation Sequence | python | [practice127.py](solutions/python/practice127.py) | Incomplete Header (Note or Topic (missing)) |
 | Permutation Sequence | python | [practice13.py](solutions/python/practice13.py) | Complete |
 | Persistent Bugger. | python | [practice75.py](solutions/python/practice75.py) | Complete |
@@ -514,7 +514,7 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 | So Many Permutations! | python | [practice402.py](solutions/python/practice402.py) | Complete |
 | Stressful Subject | python | [practice227.py](solutions/python/practice227.py) | Incomplete Header (Note or Topic (missing)) |
 | Strip Comments | python | [practice388.py](solutions/python/practice388.py) | Incomplete Header (Note or Topic (missing)) |
-| The Highest Building | python | [practice394.py](solutions/python/practice394.py) | Complete |
+| The Highest Building | python | [practice394.py](solutions/python/practice394.py) | Incomplete Header (Source (blank)) |
 | The Hurdle Race | python | [practice292.py](solutions/python/practice292.py) | Complete |
 | The Minion Game | python | [practice280.py](solutions/python/practice280.py) | Complete |
 | The Solar System - Lost Moons | python | [practice228.py](solutions/python/practice228.py) | Complete |
@@ -535,7 +535,7 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 118
+**Total needing attention:** 124
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -595,6 +595,7 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Find the Difference | python | [practice339.py](solutions/python/practice339.py) | Incomplete Header (Note or Topic (missing)) |
 | Spiral Matrix II | python | [practice340.py](solutions/python/practice340.py) | Incomplete Header (Note or Topic (missing)) |
 | Generate Parentheses | python | [practice341.py](solutions/python/practice341.py) | Incomplete Header (Note or Topic (missing)) |
+| Count Even Letters | python | [practice345.py](solutions/python/practice345.py) | Incomplete Header (Source (blank)) |
 | Vowel and Consonant Counter | python | [practice355.py](solutions/python/practice355.py) | Incomplete Header (Source (blank)) |
 | Minimum Distances | python | [practice356.py](solutions/python/practice356.py) | Incomplete Header (Note or Topic (missing)) |
 | Fair Rations | python | [practice357.py](solutions/python/practice357.py) | Incomplete Header (Note or Topic (missing)) |
@@ -611,19 +612,24 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Rotate List | python | [practice377.py](solutions/python/practice377.py) | Incomplete Header (Note or Topic (missing)) |
 | Find Pivot Index | python | [practice378.py](solutions/python/practice378.py) | Incomplete Header (Note or Topic (missing)) |
 | Spiral Matrix | python | [practice379.py](solutions/python/practice379.py) | Incomplete Header (Note or Topic (missing)) |
+| Valid Phone Number | python | [practice380.py](solutions/python/practice380.py) | Incomplete Header (Source (blank)) |
 | CamelCase | python | [practice382.py](solutions/python/practice382.py) | Incomplete Header (Note or Topic (missing)) |
 | Counting Sort 1 | python | [practice384.py](solutions/python/practice384.py) | Incomplete Header (Note or Topic (missing)) |
+| Pair of Gloves | python | [practice385.py](solutions/python/practice385.py) | Incomplete Header (Source (blank)) |
 | Strip Comments | python | [practice388.py](solutions/python/practice388.py) | Incomplete Header (Note or Topic (missing)) |
 | Next bigger number with the same digits | python | [practice389.py](solutions/python/practice389.py) | Incomplete Header (Note or Topic (missing)) |
 | Count IP Addresses | python | [practice390.py](solutions/python/practice390.py) | Incomplete Header (Note or Topic (missing)) |
 | Most frequently used words in a text | python | [practice391.py](solutions/python/practice391.py) | Incomplete Header (Note or Topic (missing)) |
 | Tic-Tac-Toe Checker | python | [practice393.py](solutions/python/practice393.py) | Incomplete Header (Note or Topic (missing)) |
+| The Highest Building | python | [practice394.py](solutions/python/practice394.py) | Incomplete Header (Source (blank)) |
+| Cookies | python | [practice395.py](solutions/python/practice395.py) | Incomplete Header (Source (blank)) |
 | Combination Sum | python | [practice397.py](solutions/python/practice397.py) | Incomplete Header (Note or Topic (missing)) |
 | Integer to Roman | python | [practice398.py](solutions/python/practice398.py) | Incomplete Header (Note or Topic (missing)) |
 | Sort Array by Increasing Frequency | python | [practice399.py](solutions/python/practice399.py) | Incomplete Header (Note or Topic (missing)) |
 | Count Capital Letters in String | python | [practice4.py](solutions/python/practice4.py) | Incomplete Header (Source (blank)) |
 | Shortest Escape Path | python | [practice404.py](solutions/python/practice404.py) | Incomplete Header (Source (blank)) |
 | Flood Fill | python | [practice405.py](solutions/python/practice405.py) | Incomplete Header (Note or Topic (missing)) |
+| Longest Subarray with Sum K | python | [practice406.py](solutions/python/practice406.py) | Incomplete Header (Source (missing)) |
 | Word Ladder | python | [practice407.py](solutions/python/practice407.py) | Incomplete Header (Note or Topic (missing)) |
 | Character Frequency Counter | python | [practice415.py](solutions/python/practice415.py) | Incomplete Header (Note or Topic (missing)) |
 | Second Largest Distinct Number | python | [practice416.py](solutions/python/practice416.py) | Incomplete Header (Note or Topic (missing)) |
