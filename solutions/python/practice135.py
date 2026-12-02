@@ -2,6 +2,7 @@
 # Source: https://leetcode.com/problems/remove-duplicates-from-sorted-array/
 
 def remove_duplicates(arr):
+    """Return the number of distinct values in a sorted array."""
     return len(set(arr))
 
 print(remove_duplicates([1, 1, 2]))
