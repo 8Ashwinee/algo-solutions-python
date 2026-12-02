@@ -1,5 +1,5 @@
 # Problem: Valid Phone Number
-# Source: https://www.codewars.com/
+# Source:
 # Note: Validates phone number string format using regex
 import re
 def valid_phone_number(phone_number):

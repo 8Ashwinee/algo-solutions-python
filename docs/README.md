@@ -1,22 +1,23 @@
 # Algorithm Solutions - GitHub Pages
 
-A searchable, filterable web interface for browsing algorithm solutions by language, topic, and problem.
+A dark-mode multi-language workbench for browsing algorithm solutions, inspecting source code and notes, and comparing implementations across languages.
 
 ## Features
 
-- Search by problem name or file name
-- Filter by programming language and algorithm topic
-- Direct links to problem sources and solution files
-- Responsive layout and system dark-mode support
-- No build step required for GitHub Pages
+- Group problems across languages and filter to multi-language problems
+- Inspect source code inline with syntax highlighting, line numbers, and copy support
+- Compare any two implementations side by side in a split inspector drawer
+- Filter by language, normalized topic, platform, or free-text search (`/` shortcut)
+- Switch between grouped problem view and a full file index table with line counts and test links
+- Shareable URL query parameters with zero build steps required for GitHub Pages
 
 ## How to Update the Solution Index
 
-The index is generated from solution file headers and problem names.
+The index (`docs/data.json`) and code bundle (`docs/code.json`) are generated from files under `solutions/` and `tests/`.
 
 ### Automatic Method
 
-The GitHub Actions workflow regenerates `docs/data.json` when files under `solutions/` change on `main`. It has explicit permission to commit the generated index.
+The GitHub Actions workflow regenerates `docs/data.json` and `docs/code.json` when files under `solutions/` change on `main`.
 
 ### Manual Method
 
@@ -32,13 +33,9 @@ On Linux or macOS, run the Python generator:
 python3 .github/scripts/generate-index.py
 ```
 
-Both commands use the same generator, so the generated index stays consistent across platforms.
+## Topic and Note Metadata
 
-## Topic Metadata
-
-Add an optional `Topics` header to a solution to override automatic topic detection. Separate multiple topics with commas.
-
-Python example:
+Add `Problem`, `Source`, and `Topic` or `Note` headers at the top of each solution file:
 
 ```python
 # Problem: Two Sum
@@ -46,27 +43,32 @@ Python example:
 # Topics: Arrays, Hash Table, Two Pointers
 ```
 
-JavaScript/C++/Java example:
-
 ```javascript
 // Problem: Valid Parentheses
 // Source: https://leetcode.com/problems/valid-parentheses/
-// Topics: Strings, Stack & Queue
+// Note: Use an array as a stack to match each closing bracket
 ```
-
-When no `Topics` header is present, the generator assigns topics using the problem title. Unmatched titles are placed in **General** and can be given more specific topics through the header.
 
 ## File Structure
 
-```
+```text
 docs/
 ├── index.html
 ├── style.css
+├── css/
+│   ├── tokens.css
+│   ├── workbench.css
+│   └── inspector.css
+├── js/
+│   ├── languages.js
+│   ├── highlighter.js
+│   ├── data-store.js
+│   ├── views.js
+│   └── inspector.js
 ├── script.js
 ├── data.json
+├── code.json
 └── README.md
 ```
-
-Each solution card shows its problem name, language, topics, source link (when available), and repository file link.
 
 **Site URL:** https://huerte.github.io/algo-solutions/

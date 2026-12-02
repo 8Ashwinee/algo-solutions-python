@@ -1,5 +1,5 @@
 # Problem: Pair of Gloves
-# Source: https://www.hackerrank.com/
+# Source:
 # Note: Counts matching pairs of gloves by color
 from collections import Counter
 def number_of_pairs(gloves):

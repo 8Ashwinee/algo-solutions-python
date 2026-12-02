@@ -1,0 +1,205 @@
+/* Expandable multi-select filter picker and active filter tags */
+.multi-picker {
+    position: relative;
+}
+
+.picker-trigger {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-2);
+    width: 100%;
+    min-height: 36px;
+    padding: 0 var(--space-3);
+    background: var(--bg-surface);
+    border: 1px solid var(--border-hairline);
+    border-radius: var(--radius-control);
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+    text-align: left;
+    transition: border-color var(--transition-fast), color var(--transition-fast);
+}
+
+.picker-trigger:hover,
+.picker-trigger[aria-expanded="true"] {
+    border-color: var(--border-strong);
+    color: var(--text-primary);
+}
+
+.picker-label-active {
+    color: var(--accent);
+    font-weight: 500;
+}
+
+.picker-menu {
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 0;
+    z-index: 35;
+    min-width: 240px;
+    width: max(100%, 240px);
+    padding: 6px;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-frame);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.picker-menu[hidden] {
+    display: none;
+}
+
+.picker-search {
+    width: 100%;
+    min-height: 32px;
+    padding: 0 10px;
+    background: var(--bg-canvas);
+    border: 1px solid var(--border-hairline);
+    border-radius: var(--radius-control);
+    color: var(--text-primary);
+    font-size: 0.8125rem;
+}
+
+.picker-search:focus {
+    border-color: var(--accent-border);
+    outline: none;
+}
+
+.picker-mode-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2px 4px;
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+.picker-mode-switch {
+    display: inline-flex;
+    border: 1px solid var(--border-hairline);
+    border-radius: var(--radius-control);
+    overflow: hidden;
+}
+
+.picker-mode-btn {
+    padding: 2px 8px;
+    border: 0;
+    background: transparent;
+    color: var(--text-secondary);
+    font-size: 0.75rem;
+}
+
+.picker-mode-btn[aria-pressed="true"] {
+    background: var(--accent-dim);
+    color: var(--accent);
+}
+
+.picker-list {
+    max-height: 240px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.picker-option {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-3);
+    width: 100%;
+    padding: 6px 8px;
+    border: 0;
+    border-radius: var(--radius-control);
+    background: transparent;
+    color: var(--text-secondary);
+    font-size: 0.8125rem;
+    text-align: left;
+}
+
+.picker-option:hover {
+    background: var(--bg-elevated);
+    color: var(--text-primary);
+}
+
+.picker-option[aria-selected="true"] {
+    color: var(--text-primary);
+}
+
+.picker-option-left {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+}
+
+.picker-box {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 15px;
+    height: 15px;
+    border: 1px solid var(--border-strong);
+    border-radius: 3px;
+    flex-shrink: 0;
+    color: var(--bg-canvas);
+}
+
+.picker-option[aria-selected="true"] .picker-box {
+    background: var(--accent);
+    border-color: var(--accent);
+}
+
+.picker-empty {
+    padding: 12px 8px;
+    text-align: center;
+    font-size: 0.8125rem;
+    color: var(--text-muted);
+}
+
+.picker-clear {
+    width: 100%;
+    padding: 6px 8px;
+    border: 0;
+    border-top: 1px solid var(--border-hairline);
+    background: transparent;
+    color: var(--accent);
+    font-size: 0.75rem;
+    text-align: left;
+}
+
+.picker-clear:hover {
+    text-decoration: underline;
+}
+
+.active-filters {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    padding-bottom: var(--space-3);
+}
+
+.active-filters[hidden] {
+    display: none;
+}
+
+.active-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 3px 8px;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-hairline);
+    border-radius: var(--radius-control);
+    color: var(--text-secondary);
+    font-size: 0.75rem;
+}
+
+.active-tag:hover {
+    border-color: var(--border-strong);
+    color: var(--text-primary);
+}
+
