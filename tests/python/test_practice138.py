@@ -14,7 +14,7 @@ class CharCodeCalculationTest(unittest.TestCase):
         self.assertEqual(calc("aaaaaddddr"), 30)
 
     def test_no_sevens(self):
-        self.assertEqual(calc("a"), 0)
+        self.assertEqual(calc("b"), 0)
 
 
 if __name__ == "__main__":
