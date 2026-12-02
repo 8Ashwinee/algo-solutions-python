@@ -19,7 +19,7 @@ REPO = os.environ.get("GITHUB_REPOSITORY", "Huerte/algo-solutions")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 README_PATH = os.environ.get("README_PATH", "README.md")
 
-# Guard: fail fast if the token is missing — the API will 403 without it.
+# Fail fast if the token is missing; the API returns 403 without it.
 if not TOKEN:
     print("ERROR: GITHUB_TOKEN env var is not set.", file=sys.stderr)
     sys.exit(1)
@@ -32,8 +32,7 @@ MARKER_END = "<!-- CONTRIBUTORS:END -->"
 AVATAR_SIZE = 64
 AVATAR_MARGIN = 2
 
-# Guard: shared session with a UA header so GitHub doesn't rate-limit us
-# as an anonymous client.
+# Shared session with auth/API headers so GitHub doesn't rate-limit us as anonymous.
 SESSION = requests.Session()
 SESSION.headers.update(
     {
@@ -51,9 +50,8 @@ def is_bot(user: dict) -> bool:
 
 def _get_with_retry(url: str, params: dict, max_retries: int = 5) -> requests.Response:
     """
-    Guard: retries on transient 5xx errors and rate-limit (429/403) responses
-    with exponential backoff. Raises on permanent client errors (4xx except
-    429/403) so callers get a clear error instead of a silent bad state.
+    Retries on transient 5xx errors and rate-limit (429/403) responses
+    with exponential backoff. Raises on permanent 4xx errors.
     """
     wait = 5
     for attempt in range(1, max_retries + 1):
@@ -74,7 +72,6 @@ def _get_with_retry(url: str, params: dict, max_retries: int = 5) -> requests.Re
             wait = min(wait * 2, 120)
             continue
 
-        # Transient server error — back off and retry.
         if resp.status_code >= 500:
             print(
                 f"Server error {resp.status_code} on attempt {attempt}/{max_retries}. "
@@ -85,10 +82,8 @@ def _get_with_retry(url: str, params: dict, max_retries: int = 5) -> requests.Re
             wait = min(wait * 2, 120)
             continue
 
-        # Permanent client error (404, 401, etc.) — fail immediately.
         resp.raise_for_status()
 
-    # Guard: if all retries exhausted, give up with a clear message.
     raise RuntimeError(f"Request to {url} failed after {max_retries} retries.")
 
 
@@ -103,7 +98,6 @@ def fetch_contributors() -> list[dict]:
         )
         batch = resp.json()
 
-        # Guard: ensure the API returned a list, not an error object.
         if not isinstance(batch, list):
             print(
                 f"ERROR: Unexpected response from /contributors: {batch}",
@@ -120,7 +114,7 @@ def fetch_contributors() -> list[dict]:
                 commit_contributors[login] = c
         page += 1
 
-    # Also pull merged PR authors — real-time, no lag.
+    # Also pull merged PR authors (real-time, no /contributors endpoint lag).
     # This catches contributors whose commits haven't propagated to the
     # /contributors endpoint yet (e.g. immediately after a first merge).
     pr_contributors: dict[str, dict] = {}
@@ -132,7 +126,6 @@ def fetch_contributors() -> list[dict]:
         )
         batch = resp.json()
 
-        # Guard: ensure the API returned a list.
         if not isinstance(batch, list):
             print(
                 f"ERROR: Unexpected response from /pulls: {batch}",
@@ -175,7 +168,6 @@ def build_html(contributors: list[dict]) -> str:
         avatar = c.get("avatar_url", "")
         profile = c.get("html_url", f"https://github.com/{login}")
 
-        # Guard: skip entries with missing required fields.
         if not login or not avatar:
             print(f"WARNING: Skipping contributor with incomplete data: {c}")
             continue
@@ -188,19 +180,15 @@ def build_html(contributors: list[dict]) -> str:
             f"</a>"
         )
 
-    # Guard: if no valid contributors were found, return an empty block rather
-    # than writing broken HTML.
     if not anchors:
         print("WARNING: No valid contributors to render.", file=sys.stderr)
         return '<p align="center">\n<!-- No contributors found -->\n</p>'
 
-    # No whitespace between anchors — prevents GitHub from inserting a space
-    # character between each avatar when rendering inline HTML.
+    # No whitespace between anchors so GitHub doesn't render spaces between avatars.
     return '<p align="center">\n' + "".join(anchors) + "\n</p>"
 
 
 def update_readme(html: str) -> bool:
-    # Guard: verify README exists before trying to open it.
     if not os.path.isfile(README_PATH):
         print(f"ERROR: README file not found at '{README_PATH}'.", file=sys.stderr)
         sys.exit(1)
@@ -208,7 +196,6 @@ def update_readme(html: str) -> bool:
     with open(README_PATH, "r", encoding="utf-8") as f:
         content = f.read()
 
-    # Guard: both markers must exist or we'd corrupt the file.
     if MARKER_START not in content or MARKER_END not in content:
         print(
             f"ERROR: Markers not found in {README_PATH}. "
@@ -217,7 +204,6 @@ def update_readme(html: str) -> bool:
         )
         sys.exit(1)
 
-    # Guard: markers must be in the right order.
     if content.index(MARKER_START) > content.index(MARKER_END):
         print(
             f"ERROR: CONTRIBUTORS:START appears after CONTRIBUTORS:END in {README_PATH}.",
@@ -233,7 +219,7 @@ def update_readme(html: str) -> bool:
     new_content = pattern.sub(new_block, content)
 
     if new_content == content:
-        print("No changes — README already up to date.")
+        print("No changes: README already up to date.")
         return False
 
     with open(README_PATH, "w", encoding="utf-8") as f:
@@ -250,7 +236,6 @@ def main() -> None:
     for c in humans:
         print(f"  - {c['login']}")
 
-    # Guard: warn (but don't fail) if contributor list is unexpectedly empty.
     if not humans:
         print(
             "WARNING: No human contributors found. README will not be updated.",

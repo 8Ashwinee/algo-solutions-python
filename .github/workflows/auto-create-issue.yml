@@ -8,7 +8,7 @@ on:
       - "solutions/**"
   workflow_dispatch:
 
-# Guard: prevent concurrent runs from creating duplicate issues
+# Prevent concurrent runs from creating duplicate issues
 concurrency:
   group: auto-create-issue
   cancel-in-progress: false

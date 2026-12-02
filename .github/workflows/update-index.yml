@@ -10,7 +10,7 @@ on:
       - '.github/scripts/generate-index.py'
   workflow_dispatch:
 
-# Guard: queue concurrent runs — never let two runs push at the same time.
+# Queue concurrent runs so two runs never push at the same time.
 concurrency:
   group: update-index
   cancel-in-progress: false
@@ -21,12 +21,12 @@ permissions:
 jobs:
   update-index:
     runs-on: ubuntu-latest
-    timeout-minutes: 10  # Guard: kill runaway jobs.
+    timeout-minutes: 10
 
     steps:
       - uses: actions/checkout@v4
         with:
-          # Guard: full history required so git rebase works correctly.
+          # Full history is required for git rebase.
           fetch-depth: 0
           ref: main
           persist-credentials: true
@@ -36,7 +36,6 @@ jobs:
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
-          # Guard: abort if the remote is unreachable before doing any work.
           if ! git ls-remote --exit-code origin > /dev/null 2>&1; then
             echo "ERROR: Remote 'origin' is unreachable. Aborting."
             exit 1
@@ -52,7 +51,6 @@ jobs:
         run: |
           git add docs/data.json docs/code.json
 
-          # Guard: skip commit + push entirely when index files are unchanged.
           if git diff --cached --quiet; then
             echo "No changes to index."
             echo "has_changes=false" >> "$GITHUB_OUTPUT"
@@ -66,8 +64,7 @@ jobs:
         run: |
           git commit -m "chore: update solutions index [skip ci]"
 
-      # Guard: pull-rebase retry loop handles the race condition where another
-      # commit lands on main between checkout and push.
+      # Retry push with rebase if another commit lands on main between checkout and push.
       - name: Push (with rebase retry on rejection)
         if: steps.changes.outputs.has_changes == 'true'
         run: |
@@ -84,7 +81,6 @@ jobs:
             if git pull --rebase --autostash origin main; then
               echo "Rebase succeeded."
             else
-              # Guard: abort cleanly so repo is never left mid-rebase.
               echo "WARNING: Rebase failed on attempt $ATTEMPT. Aborting rebase."
               git rebase --abort 2>/dev/null || true
               sleep $WAIT

@@ -43,8 +43,8 @@ jobs:
               return;
             }
 
-            // React to every merged contribution PR with like (+1) and celebration (hooray)
-            for (const content of ['+1', 'hooray']) {
+            // React to every merged contribution PR with like (+1), celebration (hooray), and rocket
+            for (const content of ['+1', 'hooray', 'rocket']) {
               try {
                 await github.rest.reactions.createForIssue({
                   owner,

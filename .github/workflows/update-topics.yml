@@ -9,7 +9,7 @@ on:
       - "scripts/generate_topics_index.py"
   workflow_dispatch:
 
-# Guard: queue concurrent runs — never let two runs push at the same time.
+# Queue concurrent runs so two runs never push at the same time.
 concurrency:
   group: update-topics
   cancel-in-progress: false
@@ -21,13 +21,13 @@ jobs:
   update-topics:
     name: Regenerate TOPICS.md
     runs-on: ubuntu-latest
-    timeout-minutes: 10  # Guard: kill runaway jobs.
+    timeout-minutes: 10
 
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
         with:
-          # Guard: full history required so git rebase works correctly.
+          # Full history is required for git rebase.
           fetch-depth: 0
           ref: main
 
@@ -36,7 +36,6 @@ jobs:
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name  "github-actions[bot]"
 
-          # Guard: abort if the remote is unreachable before doing any work.
           if ! git ls-remote --exit-code origin > /dev/null 2>&1; then
             echo "ERROR: Remote 'origin' is unreachable. Aborting."
             exit 1
@@ -57,9 +56,8 @@ jobs:
         run: |
           git add TOPICS.md
 
-          # Guard: skip commit + push entirely when TOPICS.md is unchanged.
           if git diff --cached --quiet; then
-            echo "TOPICS.md already up to date — nothing to commit."
+            echo "TOPICS.md already up to date; nothing to commit."
             echo "has_changes=false" >> "$GITHUB_OUTPUT"
           else
             echo "Changes detected in TOPICS.md."
@@ -71,8 +69,7 @@ jobs:
         run: |
           git commit -m "docs: dynamically update TOPICS.md catalog and counts [skip ci]"
 
-      # Guard: pull-rebase retry loop handles the race condition where another
-      # commit lands on main between checkout and push.
+      # Retry push with rebase if another commit lands on main between checkout and push.
       - name: Push (with rebase retry on rejection)
         if: steps.changes.outputs.has_changes == 'true'
         run: |
@@ -89,7 +86,6 @@ jobs:
             if git pull --rebase --autostash origin main; then
               echo "Rebase succeeded."
             else
-              # Guard: abort cleanly so repo is never left mid-rebase.
               echo "WARNING: Rebase failed on attempt $ATTEMPT. Aborting rebase."
               git rebase --abort 2>/dev/null || true
               sleep $WAIT
