@@ -174,7 +174,7 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 | A Number After a Double Reversal | python | [practice100.py](solutions/python/practice100.py) | Complete |
 | Add Two Numbers | python | [practice125.py](solutions/python/practice125.py) | Complete |
 | Add Two Numbers | python | [practice37.py](solutions/python/practice37.py) | Complete |
-| Alternating Digit Sum | php | [practice1.php](solutions/php/practice1.php) | Incomplete Header (Note or Topic (missing)) |
+| Alternating Digit Sum | php | [practice1.php](solutions/php/practice1.php) | Complete |
 | Alternating Digit Sum | python | [practice30.py](solutions/python/practice30.py) | Complete |
 | Area of a Square | python | [practice401.py](solutions/python/practice401.py) | Complete |
 | Calculate Alternating Digit Sum | javascript | [practice2.js](solutions/javascript/practice2.js) | Complete |
@@ -535,13 +535,12 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 119
+**Total needing attention:** 118
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
 | Group Anagrams | javascript | [practice4.js](solutions/javascript/practice4.js) | In Progress / Needs Work |
 | Merge Intervals | javascript | [practice7.js](solutions/javascript/practice7.js) | In Progress / Needs Work |
-| Alternating Digit Sum | php | [practice1.php](solutions/php/practice1.php) | Incomplete Header (Note or Topic (missing)) |
 | Calculate Alternating Digit Sum | python | [practice101.py](solutions/python/practice101.py) | Incomplete Header (Note or Topic (missing)) |
 | Calculate Percentage of Letter in String | python | [practice102.py](solutions/python/practice102.py) | Incomplete Header (Note or Topic (missing)) |
 | Multiply Two Strings | python | [practice104.py](solutions/python/practice104.py) | Incomplete Header (Note or Topic (missing)) |
