@@ -3,6 +3,7 @@
 # Topic: Sequences, Math
 
 def tribonacci(signature, n):
+    """Return the first n terms of a sequence that starts with signature, each later term being the sum of the previous three."""
     if n <= 0:
         return []
     if n <= 3:
