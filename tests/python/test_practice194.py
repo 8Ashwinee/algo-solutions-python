@@ -9,7 +9,7 @@ from practice194 import sort_by_binary_ones  # noqa: E402
 
 class SortByBinaryOnesTest(unittest.TestCase):
     def test_examples(self):
-        self.assertEqual(sort_by_binary_ones([1, 15, 5, 7, 3]), [15, 7, 5, 3, 1])
+        self.assertEqual(sort_by_binary_ones([1, 15, 5, 7, 3]), [15, 7, 3, 5, 1])
         self.assertEqual(sort_by_binary_ones([5, 2049, 3]), [3, 5, 2049])
         self.assertEqual(
             sort_by_binary_ones([99, 51, 21, 7, 44, 50, 49, 25, 5, 80, 33, 1]),
