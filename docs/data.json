@@ -7023,7 +7023,7 @@
       "Strings"
     ],
     "note": "",
-    "lines": 10,
+    "lines": 11,
     "hasTest": true,
     "testPath": "tests/python/test_practice438.py",
     "path": "solutions/python/practice438.py"
