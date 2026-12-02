@@ -9,13 +9,13 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 
 - [Array](#array) (115)
 - [Dynamic Programming](#dynamic-programming) (4)
-- [Graph](#graph) (1)
+- [Graph](#graph) (2)
 - [Hash Map / Set](#hash-map--set) (7)
 - [Math](#math) (90)
 - [Sorting & Search](#sorting--search) (12)
 - [String](#string) (109)
 - [Tree](#tree) (4)
-- [Unclassified](#unclassified) (128)
+- [Unclassified](#unclassified) (127)
 
 ## Array
 
@@ -151,6 +151,7 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 | Problem | Language | File | Status |
 |---|---|---|---|
 | Course Schedule | python | [practice426.py](solutions/python/practice426.py) | Complete |
+| Flood Fill | python | [practice405.py](solutions/python/practice405.py) | Complete |
 
 ## Hash Map / Set
 
@@ -460,7 +461,6 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 | Find the Median | python | [practice290.py](solutions/python/practice290.py) | Complete |
 | FizzBuzz with Twist | python | [practice251.py](solutions/python/practice251.py) | Incomplete Header (Note or Topic (missing)) |
 | FizzBuzz++ | python | [practice375.py](solutions/python/practice375.py) | Complete |
-| Flood Fill | python | [practice405.py](solutions/python/practice405.py) | Incomplete Header (Note or Topic (missing)) |
 | Furthest Point From Origin | python | [practice317.py](solutions/python/practice317.py) | Complete |
 | Gas Station | python | [practice414.py](solutions/python/practice414.py) | Complete |
 | Generate Permutations | python | [practice141.py](solutions/python/practice141.py) | Incomplete Header (Source (blank)) |
@@ -535,7 +535,7 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 124
+**Total needing attention:** 123
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -628,7 +628,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Sort Array by Increasing Frequency | python | [practice399.py](solutions/python/practice399.py) | Incomplete Header (Note or Topic (missing)) |
 | Count Capital Letters in String | python | [practice4.py](solutions/python/practice4.py) | Incomplete Header (Source (blank)) |
 | Shortest Escape Path | python | [practice404.py](solutions/python/practice404.py) | Incomplete Header (Source (blank)) |
-| Flood Fill | python | [practice405.py](solutions/python/practice405.py) | Incomplete Header (Note or Topic (missing)) |
 | Longest Subarray with Sum K | python | [practice406.py](solutions/python/practice406.py) | Incomplete Header (Source (missing)) |
 | Word Ladder | python | [practice407.py](solutions/python/practice407.py) | Incomplete Header (Note or Topic (missing)) |
 | Character Frequency Counter | python | [practice415.py](solutions/python/practice415.py) | Incomplete Header (Note or Topic (missing)) |
