@@ -6384,11 +6384,11 @@
     "source": "https://leetcode.com/problems/flood-fill/",
     "platform": "LeetCode",
     "topics": [
-      "Graphs",
-      "Matrix"
+      "Graph Traversal",
+      "Breadth-First Search (BFS)"
     ],
     "note": "",
-    "lines": 35,
+    "lines": 36,
     "hasTest": true,
     "testPath": "tests/python/test_practice405.py",
     "path": "solutions/python/practice405.py"

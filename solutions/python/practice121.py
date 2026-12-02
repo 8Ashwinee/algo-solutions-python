@@ -4,7 +4,7 @@
 # Note: Returns all elements of a matrix in spiral order.
 
 def spiral_display(arr):
-
+    """Return elements of a square matrix in clockwise spiral order as a space-separated string."""
     s = []
 
     n = len(arr)
