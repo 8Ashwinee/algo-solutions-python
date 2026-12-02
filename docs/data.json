@@ -174,8 +174,8 @@
     ],
     "note": "Go implementation using a stack",
     "lines": 59,
-    "hasTest": false,
-    "testPath": "",
+    "hasTest": true,
+    "testPath": "tests/go/test_practice1.go",
     "path": "solutions/go/practice1.go"
   },
   {
