@@ -5,7 +5,7 @@ from collections import Counter
 import re
 
 def top_3_words(text):
-    
+    """Return the three most frequent words in text, ignoring case and punctuation."""
     words = re.findall(r"[a-z']+", text.lower())
     
     words = [w for w in words if any(c.isalpha() for c in w)]
