@@ -6916,7 +6916,7 @@
       "Formatting"
     ],
     "note": "",
-    "lines": 12,
+    "lines": 13,
     "hasTest": true,
     "testPath": "tests/python/test_practice432.py",
     "path": "solutions/python/practice432.py"
