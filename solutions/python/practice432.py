@@ -4,6 +4,7 @@
 # Status: ✅ Done
 
 def tower_builder(n_floors):
+    """Return a list of strings, one per floor, forming a centered pyramid of n_floors."""
     tower = []
     for i in range(n_floors):
         spaces = " " * (n_floors - i - 1)
