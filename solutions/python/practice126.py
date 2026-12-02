@@ -2,6 +2,7 @@
 # Source: https://leetcode.com/problems/spiral-matrix-ii/
 
 def spiralMatrix(n):
+    """Return an n x n matrix filled with 1..n^2 in spiral order."""
     
     left, right = 0, n - 1
     top, down = 0, n - 1
