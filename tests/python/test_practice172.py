@@ -32,7 +32,8 @@ class MaximizeItTest(unittest.TestCase):
             "2 3 4",
             "2 2 5",
         ]
-        self.assertEqual(self.run_script(inputs), "9")
+        # Sums of squares: 9+4=13, 9+25=34, 16+4=20, 16+25=41. Mod 10 gives 3, 4, 0, 1.
+        self.assertEqual(self.run_script(inputs), "4")
 
 
 if __name__ == "__main__":
