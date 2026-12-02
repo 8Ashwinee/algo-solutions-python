@@ -2,7 +2,7 @@
 
 # Problem: Alternating Digit Sum
 # Source: https://leetcode.com/problems/alternating-digit-sum/description/
-# Read the digits from left to right, adding the first, subtracting the next,
+# Note: Read the digits from left to right, adding the first, subtracting the next,
 # and continuing to alternate. For example, 521 becomes 5 - 2 + 1 = 4.
 
 

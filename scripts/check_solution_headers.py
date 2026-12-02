@@ -18,7 +18,7 @@ THIRD_FIELD_ALTERNATIVES = ("Note", "Topic")
 
 # Matches any supported comment prefix followed by field: value
 # s? handles plural "Topics:"
-HEADER_PATTERN = r"^\s*(?:#|//|--|/\*+|\*|<!--)\s*{field}s?\s*:\s*(.*?)\s*(?:\*/|-->)?\s*$"
+HEADER_PATTERN = r"^\s*(?:#|//|--|/\*+|\*|<!--|;|%|\{-)\s*{field}s?\s*:\s*(.*?)\s*(?:\*/|-->|-\})?\s*$"
 SOLUTION_FILENAME = re.compile(r"^practice\d+\.[A-Za-z0-9]+$")
 IGNORED_SUFFIXES = {".pyc", ".pyo", ".pyd", ".class", ".o", ".out", ".exe"}
 
