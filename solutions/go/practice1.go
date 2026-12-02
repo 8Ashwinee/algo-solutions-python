@@ -43,7 +43,7 @@ func main() {
         {"()[]{}", true},
         {"(]", false},
         {"([)]", false},
-        "{[]}", true},
+        {"{[]}", true},
         {"", true},
     }
     
