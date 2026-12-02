@@ -33,29 +33,50 @@ jobs:
             const pr = prObj.number;
             const { owner, repo } = context.repo;
 
+            const isBot = (user) => {
+              const login = user?.login || "";
+              return user?.type === "Bot" || /\[bot\]|(-bot$)|(^bot-)/i.test(login);
+            };
+
+            if (isBot(prObj.user)) {
+              console.log(`Author @${author} is a bot. Skipping thank-you comment.`);
+              return;
+            }
+
             // Count merged PRs by this author in the repo.
             // author_association is unreliable here because on the `closed` event
             // the author's commits are already in main, so GitHub upgrades them
             // from FIRST_TIME_CONTRIBUTOR to CONTRIBUTOR before the check runs.
             let mergedCount = 0;
             let page = 1;
+            let hasMorePrPages = true;
             const maxPages = 20; // Guard against unbounded pagination
+            const humanLogins = new Set();
 
             while (page <= maxPages) {
               const { data } = await github.rest.pulls.list({
                 owner, repo, state: 'closed', per_page: 100, page
               });
-              if (!data || data.length === 0) break;
+              if (!data || data.length === 0) {
+                hasMorePrPages = false;
+                break;
+              }
 
               for (const p of data) {
-                if (p.user && p.user.login === author && p.merged_at) {
+                if (!p.merged_at || !p.user) continue;
+                if (!isBot(p.user) && p.user.login) {
+                  humanLogins.add(p.user.login);
+                }
+                if (p.user.login === author) {
                   mergedCount++;
-                  // Guard: if author already has more than 1 merged PR, stop early
-                  if (mergedCount > 1) break;
                 }
               }
 
-              if (mergedCount > 1 || data.length < 100) break;
+              if (data.length < 100) {
+                hasMorePrPages = false;
+                break;
+              }
+              if (mergedCount > 1) break;
               page++;
             }
 
@@ -65,20 +86,44 @@ jobs:
               return;
             }
 
+            // Include the just-merged author and finish scanning any remaining PR pages
+            humanLogins.add(author);
+            while (hasMorePrPages && page < maxPages) {
+              page++;
+              const { data } = await github.rest.pulls.list({
+                owner, repo, state: 'closed', per_page: 100, page
+              });
+              if (!data || data.length === 0) break;
+              for (const p of data) {
+                if (p.merged_at && p.user && !isBot(p.user) && p.user.login) {
+                  humanLogins.add(p.user.login);
+                }
+              }
+              if (data.length < 100) break;
+            }
+
             let contributorCountStr = "";
             try {
-              const resp = await github.rest.repos.listContributors({
-                owner,
-                repo,
-                per_page: 1,
-                anon: 'false'
-              });
-              const link = resp.headers.link;
-              if (link) {
-                const match = link.match(/page=(\d+)>; rel="last"/);
-                if (match) {
-                  contributorCountStr = `our ${match[1]} `;
+              let contribPage = 1;
+              while (contribPage <= maxPages) {
+                const { data } = await github.rest.repos.listContributors({
+                  owner,
+                  repo,
+                  per_page: 100,
+                  page: contribPage,
+                  anon: 'false'
+                });
+                if (!data || data.length === 0) break;
+                for (const c of data) {
+                  if (!isBot(c) && c.login) {
+                    humanLogins.add(c.login);
+                  }
                 }
+                if (data.length < 100) break;
+                contribPage++;
+              }
+              if (humanLogins.size > 0) {
+                contributorCountStr = `our ${humanLogins.size} `;
               }
             } catch (err) {
               console.log("Could not fetch contributor count:", err.message);
