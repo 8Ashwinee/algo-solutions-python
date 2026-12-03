@@ -2317,7 +2317,7 @@
       "Bit Manipulation"
     ],
     "note": "Sorts numbers by descending count of binary ones, then by binary length and numeric value.",
-    "lines": 7,
+    "lines": 8,
     "hasTest": true,
     "testPath": "tests/python/test_practice194.py",
     "path": "solutions/python/practice194.py"
