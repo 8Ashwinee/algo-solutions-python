@@ -1,5 +1,6 @@
 # Problem: Tribonacci Sequence
 # Source: https://www.codewars.com/kata/556deca17c460c907e00000a
+# Difficulty: Medium (6 kyu)
 # Topic: Sequences, Math
 
 def tribonacci(signature, n):
