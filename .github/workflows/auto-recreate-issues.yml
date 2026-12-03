@@ -11,6 +11,7 @@ concurrency:
 
 permissions:
   issues: write
+  contents: read
 
 jobs:
   recreate-issue:
@@ -19,15 +20,40 @@ jobs:
     timeout-minutes: 5
 
     steps:
+      - name: Check out repository
+        if: github.event.issue.title == 'Add missing Difficulty headers to remaining solution files'
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        if: github.event.issue.title == 'Add missing Difficulty headers to remaining solution files'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Build remaining missing-difficulty checklist
+        id: difficulty_scan
+        if: github.event.issue.title == 'Add missing Difficulty headers to remaining solution files'
+        env:
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          python3 .github/scripts/build_missing_difficulty_issue.py --out "${{ runner.temp }}/difficulty_issue_body.md"
+
       - name: Recreate completed recurring issue
         uses: actions/github-script@v7
+        env:
+          DIFFICULTY_COUNT: ${{ steps.difficulty_scan.outputs.count }}
+          DIFFICULTY_BODY_PATH: ${{ runner.temp }}/difficulty_issue_body.md
         with:
           script: |
+            const fs = require('fs');
             const issue = context.payload.issue;
             if (!issue || issue.state_reason !== 'completed') {
               console.log("Issue was not closed as completed. Skipping.");
               return;
             }
+
+            const DIFFICULTY_ISSUE_TITLE = "Add missing Difficulty headers to remaining solution files";
 
             // Titles of recurring contribution issues to keep open when completed
             const RECURRING_TITLES = new Set([
@@ -36,12 +62,23 @@ jobs:
               "Translate an existing Python solution into another language",
               "Help document programming problem solutions - no coding required",
               "Be the first! Add a solution in a language this repo doesn't have yet",
+              DIFFICULTY_ISSUE_TITLE,
             ]);
 
             const title = (issue.title || "").trim();
             if (!RECURRING_TITLES.has(title)) {
               console.log(`Issue #${issue.number} ("${title}") is not a recurring issue. Skipping.`);
               return;
+            }
+
+            let body = issue.body || "";
+            if (title === DIFFICULTY_ISSUE_TITLE) {
+              const remainingCount = Number.parseInt(process.env.DIFFICULTY_COUNT || "0", 10);
+              if (!remainingCount || remainingCount <= 0) {
+                console.log("All solution files have valid Difficulty headers (0 remaining). Skipping recreation.");
+                return;
+              }
+              body = fs.readFileSync(process.env.DIFFICULTY_BODY_PATH, 'utf8');
             }
 
             const { owner, repo } = context.repo;
@@ -70,7 +107,7 @@ jobs:
               owner,
               repo,
               title,
-              body: issue.body || "",
+              body,
               labels,
             });
 
