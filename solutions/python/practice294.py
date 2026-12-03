@@ -1,5 +1,6 @@
 # Problem: Day of the Programmer
 # Source: https://www.hackerrank.com/challenges/day-of-the-programmer/problem
+# Difficulty: Easy
 # Note: Determines the 256th day of the year while accounting for Julian, Gregorian, and the 1918 calendar transition.
 def dayOfProgrammer(year):
     if year < 1919:

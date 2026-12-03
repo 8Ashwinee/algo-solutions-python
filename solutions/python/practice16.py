@@ -1,5 +1,6 @@
 # Problem: Rank Transform of an Array
 # Source: https://leetcode.com/problems/rank-transform-of-an-array/
+# Difficulty: Easy
 # Note: Used sorted index mapping to rank elements starting from 1
 #
 # Description:

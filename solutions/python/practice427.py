@@ -1,5 +1,6 @@
 # Problem: Serialize and Deserialize Binary Tree
 # Source: https://leetcode.com/problems/serialize-and-deserialize-binary-tree/
+# Difficulty: Hard
 # Topic: Tree, BFS, String
 # Status: ✅ Done
 

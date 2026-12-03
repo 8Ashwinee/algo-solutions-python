@@ -1,5 +1,6 @@
 # Problem: Valid Number
 # Source: https://leetcode.com/problems/valid-number/
+# Difficulty: Hard
 
 class Solution(object):
     def isNumber(self, s):

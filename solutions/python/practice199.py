@@ -1,5 +1,6 @@
 # Problem: Create Target Array in the Given Order
 # Source: https://leetcode.com/problems/create-target-array-in-the-given-order/
+# Difficulty: Easy
 # Note: Creates a target array by inserting each number at its corresponding index in the given order.
 class Solution(object):
     def createTargetArray(self, nums, index):

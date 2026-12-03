@@ -1,5 +1,6 @@
 # Problem: Alternating Digit Sum
 # Source: https://leetcode.com/problems/alternating-digit-sum/
+# Difficulty: Easy
 # Note: Solves the Alternating Digit Sum problem
 # Description:
 # Given a positive integer n, return the alternating digit sum of n.

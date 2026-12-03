@@ -1,5 +1,6 @@
 # Problem: Find Missing Elements
 # Source: https://leetcode.com/problems/find-missing-elements/
+# Difficulty: Easy
 # Note: Finds all missing integers between the minimum and maximum values in the array.
 class Solution:
     def findMissingElements(self, nums):

@@ -1,5 +1,6 @@
 # Problem: Sorting the Sentence
 # Source: https://leetcode.com/problems/sorting-the-sentence/
+# Difficulty: Easy
 # Note: Reconstructs the original sentence by sorting words according to the position number appended to each word.
 class Solution:
     def sortSentence(self, s: str) -> str:

@@ -1,5 +1,6 @@
 # Problem: Bigger Price
 # Source: https://py.checkio.org/en/mission/bigger-price/
+# Difficulty: Elementary+
 # Note: Returns the most expensive products from a list of dictionaries.
 # Description:
 # Given a limit and a list of dictionaries with "name" and "price" keys, return the top "limit" items

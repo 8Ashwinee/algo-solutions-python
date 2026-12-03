@@ -1,5 +1,6 @@
 # Problem: Unique Morse Code Words
 # Source: https://leetcode.com/problems/unique-morse-code-words/
+# Difficulty: Easy
 # Note: Converts words into Morse code and counts the number of unique transformations.
 
 class Solution(object):

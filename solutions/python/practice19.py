@@ -1,5 +1,6 @@
 # Problem: Minimum Path Sum
 # Source: https://leetcode.com/problems/minimum-path-sum/
+# Difficulty: Medium
 # Note: Solves the Minimum Path Sum problem
 # Description:
 # Given a m x n grid filled with non-negative numbers, find a path from top left to bottom right,

@@ -1,5 +1,6 @@
 # Problem: Counting Valleys
 # Source: https://www.hackerrank.com/challenges/counting-valleys/problem
+# Difficulty: Easy
 # Note: Counts valleys by detecting when the hiker climbs back to sea level from below it.
 def countingValleys(steps, path):
     

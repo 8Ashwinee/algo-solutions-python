@@ -1,5 +1,6 @@
 # Problem: 4Sum
 # Source: https://leetcode.com/problems/4sum/
+# Difficulty: Medium
 # Note: Sort, fix two values, then find the remaining pair with two pointers.
 # Status: ✅ Done
 

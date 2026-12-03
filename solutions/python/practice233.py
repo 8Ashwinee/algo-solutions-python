@@ -1,5 +1,6 @@
 # Problem: Smallest Range I
 # Source: https://leetcode.com/problems/smallest-range-i/
+# Difficulty: Easy
 # Note: Minimizes the difference between the maximum and minimum array values by adjusting each element by at most k.
 class Solution(object):
     def smallestRangeI(self, nums, k):

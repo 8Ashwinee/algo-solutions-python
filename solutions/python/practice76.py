@@ -1,5 +1,6 @@
 # Problem: Sqrt(x)
 # Source: https://leetcode.com/problems/sqrtx/
+# Difficulty: Easy
 # Note: Solves the Sqrt(x) problem
 # Description:
 # Given a non-negative integer x, return the square root of x rounded down to the nearest integer.

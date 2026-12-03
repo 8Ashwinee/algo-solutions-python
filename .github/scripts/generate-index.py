@@ -5,8 +5,15 @@ from __future__ import annotations
 
 import json
 import re
+import sys
 from pathlib import Path
 from urllib.parse import urlparse
+
+REPO_ROOT = Path(__file__).resolve().parents[2]
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
+
+from scripts.difficulty import normalize_difficulty  # noqa: E402
 
 IGNORED_DIRS = {"__pycache__", "node_modules", "target", "build", "dist", ".git"}
 IGNORED_SUFFIXES = {
@@ -93,7 +100,7 @@ PLATFORM_MAP = {
 }
 
 HEADER_FIELD_RE = re.compile(
-    r"^\s*(?:#|//|--|/\*+|\*|<!--|;|%|\{-)\s*(Problem|Source|Topics?|Note|Time|Space)\s*:\s*(.*?)\s*(?:\*/|-->|-\})?\s*$",
+    r"^\s*(?:#|//|--|/\*+|\*|<!--|;|%|\{-)\s*(Problem|Source|Topics?|Note|Time|Space|Difficulty)\s*:\s*(.*?)\s*(?:\*/|-->|-\})?\s*$",
     re.IGNORECASE,
 )
 COMMENT_CONT_RE = re.compile(
@@ -128,9 +135,10 @@ def is_valid_http_url(value: str) -> bool:
     return True
 
 
-def extract_header_info(content: str) -> tuple[str | None, str | None, list[str], str]:
+def extract_header_info(content: str) -> tuple[str | None, str | None, list[str], str, str | None]:
     problem = None
     source = None
+    raw_difficulty = None
     topics: list[str] = []
     note_parts: list[str] = []
     complexity_parts: list[str] = []
@@ -145,6 +153,8 @@ def extract_header_info(content: str) -> tuple[str | None, str | None, list[str]
                 problem = value
             elif key == "source" and not source and value:
                 source = value
+            elif key == "difficulty" and not raw_difficulty and value:
+                raw_difficulty = value
             elif key.startswith("topic") and value:
                 for item in re.split(r"[,;|]", value):
                     normalized = normalize_topic(item)
@@ -161,7 +171,7 @@ def extract_header_info(content: str) -> tuple[str | None, str | None, list[str]
             cont = COMMENT_CONT_RE.match(line)
             if cont and cont.group(1).strip():
                 text = clean_text(cont.group(1))
-                if not re.match(r"^(?:Problem|Source|Topics?|Note|Time|Space|Status)\s*:", text, re.IGNORECASE):
+                if not re.match(r"^(?:Problem|Source|Topics?|Note|Time|Space|Status|Difficulty)\s*:", text, re.IGNORECASE):
                     note_parts.append(text)
                     continue
             in_note = False
@@ -171,7 +181,7 @@ def extract_header_info(content: str) -> tuple[str | None, str | None, list[str]
         comp_str = ", ".join(complexity_parts)
         note = f"{note} ({comp_str})" if note else comp_str
 
-    return problem, source, topics, note
+    return problem, source, topics, note, raw_difficulty
 
 
 def infer_topics(problem: str) -> list[str]:
@@ -260,10 +270,11 @@ def generate_index() -> None:
             except OSError:
                 continue
 
-            problem, raw_source, topics, note = extract_header_info(content)
+            problem, raw_source, topics, note, raw_difficulty = extract_header_info(content)
             problem = problem or filepath.stem
             raw_source = raw_source or ""
             source_url = raw_source if is_valid_http_url(raw_source) else ""
+            difficulty, difficulty_label = normalize_difficulty(raw_difficulty)
             rel_path = filepath.relative_to(repo_root).as_posix()
 
             test_file = find_test_file(tests_dir, language_dir.name, filepath)
@@ -281,6 +292,8 @@ def generate_index() -> None:
                 "problemKey": compute_problem_key(problem, source_url),
                 "source": source_url,
                 "platform": infer_platform(raw_source),
+                "difficulty": difficulty,
+                "difficultyLabel": difficulty_label,
                 "topics": topics or infer_topics(problem),
                 "note": note,
                 "lines": line_count,

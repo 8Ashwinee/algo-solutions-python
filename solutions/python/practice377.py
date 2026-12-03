@@ -1,5 +1,6 @@
 # Problem: Rotate List
 # Source: https://leetcode.com/problems/rotate-list/
+# Difficulty: Medium
 
 class ListNode(object):
     def __init__(self, val=0, next=None):

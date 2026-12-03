@@ -1,5 +1,6 @@
 # Problem: Common Words
 # Source: https://py.checkio.org/mission/common-words/
+# Difficulty: Elementary+
 # Note: Finds words common to two comma-separated strings and returns them in alphabetical order.
 
 def checkio(line1: str, line2: str) -> str:

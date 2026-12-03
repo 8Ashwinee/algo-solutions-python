@@ -1,5 +1,6 @@
 # Problem: Sum of Variable Length Subarrays
 # Source: https://leetcode.com/problems/sum-of-variable-length-subarrays/
+# Difficulty: Easy
 # Note: Calculates the sum of subarrays ending at each index using the current element to determine the starting index.
 class Solution(object):
     def subarraySum(self, nums):

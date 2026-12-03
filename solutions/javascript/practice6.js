@@ -1,5 +1,6 @@
 // Problem: Longest Common Subsequence
 // Source: https://leetcode.com/problems/longest-common-subsequence/
+// Difficulty: Medium
 // Topic: Dynamic Programming, String
 // Status: ✅ Done
 

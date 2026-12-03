@@ -1,5 +1,6 @@
 # Problem: Minimum Absolute Difference
 # Source: https://leetcode.com/problems/minimum-absolute-difference/
+# Difficulty: Easy
 
 class Solution(object):
     def minimumAbsDifference(self, arr):

@@ -1,5 +1,6 @@
 # Problem: Decode the Message
 # Source: https://leetcode.com/problems/decode-the-message/
+# Difficulty: Easy
 # Note: Decodes a message using a substitution mapping based on the first occurrence of characters in the key.
 
 class Solution(object):

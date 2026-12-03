@@ -1,5 +1,6 @@
 # Problem: Combinations
 # Source: https://leetcode.com/problems/combinations/
+# Difficulty: Medium
 
 from itertools import combinations
 class Solution(object):

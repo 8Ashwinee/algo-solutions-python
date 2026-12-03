@@ -1,5 +1,6 @@
 # Problem: Find Closest Person
 # Source: https://leetcode.com/problems/find-closest-person/
+# Difficulty: Easy
 # Note: Compares the distances of two people from a third person and returns the closer person's number.
 
 class Solution(object):

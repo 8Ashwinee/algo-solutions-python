@@ -1,5 +1,6 @@
 # Problem: Contains Duplicate
 # Source: https://leetcode.com/problems/contains-duplicate/
+# Difficulty: Easy
 # Note: Checks whether an array contains any duplicate elements using a set.
 
 class Solution:

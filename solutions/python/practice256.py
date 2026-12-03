@@ -1,5 +1,6 @@
 # Problem: Word Ladder
 # Source: https://leetcode.com/problems/word-ladder/
+# Difficulty: Hard
 # Note: Implement BFS for shortest transformation sequence using deque
 # Status: ✅ Done
 

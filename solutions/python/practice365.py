@@ -1,5 +1,6 @@
 # Problem: Remove Duplicates from Sorted List II
 # Source: https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/
+# Difficulty: Medium
 
 class ListNode(object):
     def __init__(self, val=0, next=None):

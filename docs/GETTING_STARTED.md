@@ -355,12 +355,13 @@ Create a new file in the correct folder with the correct name. You can use any t
 
 ### Writing the required header
 
-Every solution file must start with a header at the very top. The header is just a few comment lines that say what problem you solved and where it came from.
+Every solution file must start with a header at the very top. The header is just a few comment lines that say what problem you solved, where it came from, and its difficulty on that site.
 
 **For Python (use `#` for comments):**
 ```python
 # Problem: Two Sum
 # Source: https://leetcode.com/problems/two-sum
+# Difficulty: Easy
 # Topic: Hash Table, Arrays
 ```
 
@@ -368,6 +369,7 @@ Every solution file must start with a header at the very top. The header is just
 ```javascript
 // Problem: Two Sum
 // Source: https://leetcode.com/problems/two-sum
+// Difficulty: Easy
 // Topic: Hash Table, Arrays
 ```
 
@@ -377,6 +379,7 @@ After the header, add your solution code below it.
 ```python
 # Problem: Two Sum
 # Source: https://leetcode.com/problems/two-sum
+# Difficulty: Easy
 # Topic: Hash Table, Arrays
 
 class Solution:
@@ -391,7 +394,7 @@ class Solution:
 
 Save the file when you are done.
 
-For the full header format rules and more examples, see [CONTRIBUTING.md](../CONTRIBUTING.md#3-header-comment-format).
+For the full header format rules, difficulty scale mappings, and more examples, see [CONTRIBUTING.md](../CONTRIBUTING.md#3-header-comment-format) and [DIFFICULTY_RANKING.md](DIFFICULTY_RANKING.md).
 
 ---
 

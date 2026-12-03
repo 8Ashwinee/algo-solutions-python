@@ -1,5 +1,6 @@
 # Problem: Trim Trailing Vowels
 # Source: https://leetcode.com/problems/trim-trailing-vowels/
+# Difficulty: Easy
 # Note: Removes all consecutive vowels from the end of a string while preserving the rest of the string.
 class Solution:
     def trimTrailingVowels(self, s: str) -> str:

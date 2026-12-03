@@ -1,5 +1,6 @@
 # Problem: Rank Transform of an Array
 # Source: https://leetcode.com/problems/rank-transform-of-an-array/
+# Difficulty: Easy
 # Note: Replace each element with its 1-based rank among the array's distinct sorted values
 #
 # What this does (in plain English):

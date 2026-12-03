@@ -1,5 +1,6 @@
 # Problem: Merge Two Sorted Lists
 # Source: https://leetcode.com/problems/merge-two-sorted-lists/
+# Difficulty: Easy
 # Note: Merges two sorted linked lists into one sorted linked list.
 
 class ListNode:

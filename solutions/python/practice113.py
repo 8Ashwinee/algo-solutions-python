@@ -1,5 +1,6 @@
 # Problem: Rank Elements in an Array
 # Source: https://leetcode.com/problems/rank-transform-of-an-array/
+# Difficulty: Easy
 # Topic: Array, Sorting
 # Note: Replace every number with its rank (its position among the sorted unique values).
 #

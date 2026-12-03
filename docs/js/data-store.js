@@ -30,6 +30,8 @@ export class SolutionStore {
             ...item,
             topics: Array.isArray(item.topics) && item.topics.length ? item.topics : ["General"],
             platform: item.platform || "Unspecified",
+            difficulty: item.difficulty || "Unspecified",
+            difficultyLabel: item.difficultyLabel || "",
             note: item.note || "",
             lines: Number(item.lines) || 0,
             hasTest: Boolean(item.hasTest),
@@ -60,6 +62,9 @@ export class SolutionStore {
                     source: sol.source,
                     platform: sol.platform,
                     platforms: new Set(),
+                    difficulty: "Unspecified",
+                    difficultyLabel: "",
+                    difficulties: new Set(),
                     topics: new Set(),
                     languages: new Set(),
                     solutions: [],
@@ -75,6 +80,11 @@ export class SolutionStore {
             group.solutions.push(sol);
             group.languages.add(sol.language);
             if (sol.platform) group.platforms.add(sol.platform);
+            if (sol.difficulty) group.difficulties.add(sol.difficulty);
+            if (group.difficulty === "Unspecified" && sol.difficulty && sol.difficulty !== "Unspecified") {
+                group.difficulty = sol.difficulty;
+                group.difficultyLabel = sol.difficultyLabel || sol.difficulty;
+            }
             for (const topic of sol.topics) {
                 if (topic !== "General") group.topics.add(topic);
             }
@@ -105,6 +115,9 @@ export class SolutionStore {
                 source: g.source,
                 platform: g.platform,
                 platforms: Array.from(g.platforms),
+                difficulty: g.difficulty,
+                difficultyLabel: g.difficultyLabel,
+                difficulties: Array.from(g.difficulties),
                 topics,
                 languages,
                 languageCount: languages.length,
@@ -177,6 +190,18 @@ export class SolutionStore {
             .sort((a, b) => b.count - a.count || a.platform.localeCompare(b.platform));
     }
 
+    getDifficultyCounts() {
+        const order = ["Easy", "Medium", "Hard", "Unspecified"];
+        const counts = new Map(order.map((tier) => [tier, 0]));
+        for (const sol of this.solutions) {
+            const tier = counts.has(sol.difficulty) ? sol.difficulty : "Unspecified";
+            counts.set(tier, (counts.get(tier) || 0) + 1);
+        }
+        return order
+            .map((difficulty) => ({ difficulty, count: counts.get(difficulty) || 0 }))
+            .filter((entry) => entry.count > 0);
+    }
+
     matchesTopics(itemTopics, selectedTopics, mode) {
         if (!selectedTopics.length) return true;
         if (mode === "all") {
@@ -190,6 +215,7 @@ export class SolutionStore {
         const langs = filters.languages || [];
         const topics = filters.topics || [];
         const platforms = filters.platforms || [];
+        const difficulties = filters.difficulties || [];
         const flags = new Set(filters.flags || []);
         if (filters.multiOnly) flags.add("multi");
 
@@ -202,14 +228,17 @@ export class SolutionStore {
             if (langs.length && !langs.some((l) => group.languages.includes(l))) return false;
             if (!this.matchesTopics(group.topics, topics, filters.topicMode)) return false;
             if (platforms.length && !platforms.some((p) => group.platforms.includes(p))) return false;
+            if (difficulties.length && !difficulties.some((d) => group.difficulties.includes(d))) return false;
 
             if (q) {
                 const hay = [
                     group.title,
                     group.platform,
+                    group.difficulty,
+                    group.difficultyLabel,
                     group.note,
                     ...group.topics,
-                    ...group.solutions.map((s) => `${s.filename} ${s.language} ${s.note}`),
+                    ...group.solutions.map((s) => `${s.filename} ${s.language} ${s.note} ${s.difficulty}`),
                 ].join(" ").toLowerCase();
                 if (!hay.includes(q)) return false;
             }
@@ -233,6 +262,7 @@ export class SolutionStore {
         const langs = filters.languages || [];
         const topics = filters.topics || [];
         const platforms = filters.platforms || [];
+        const difficulties = filters.difficulties || [];
         const flags = new Set(filters.flags || []);
         if (filters.multiOnly) flags.add("multi");
 
@@ -253,9 +283,10 @@ export class SolutionStore {
             if (langs.length && !langs.includes(sol.language)) return false;
             if (!this.matchesTopics(sol.topics, topics, filters.topicMode)) return false;
             if (platforms.length && !platforms.includes(sol.platform)) return false;
+            if (difficulties.length && !difficulties.includes(sol.difficulty)) return false;
 
             if (q) {
-                const hay = [sol.problem, sol.filename, sol.language, sol.platform, sol.note, ...sol.topics]
+                const hay = [sol.problem, sol.filename, sol.language, sol.platform, sol.difficulty, sol.difficultyLabel, sol.note, ...sol.topics]
                     .join(" ")
                     .toLowerCase();
                 if (!hay.includes(q)) return false;

@@ -1,5 +1,6 @@
 # Problem: Better Days
 # Source: https://leetcode.com/problems/daily-temperatures/
+# Difficulty: Medium
 # Note: Solves the Better Days problem
 # Description:
 # Given an array representing temperatures for n days, for each day find how many days 

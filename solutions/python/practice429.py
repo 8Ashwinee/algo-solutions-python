@@ -1,5 +1,6 @@
 # Problem: Merge k Sorted Lists
 # Source: https://leetcode.com/problems/merge-k-sorted-lists/
+# Difficulty: Hard
 # Topic: Linked List, Heap
 
 import heapq

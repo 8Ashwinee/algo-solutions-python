@@ -1,5 +1,6 @@
 // Problem: Search in Rotated Sorted Array
 // Source: https://leetcode.com/problems/search-in-rotated-sorted-array/
+// Difficulty: Medium
 // Topic: Binary Search, Arrays
 // Status: ✅ Done
 

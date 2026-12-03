@@ -1,5 +1,6 @@
 # Problem: Decode Ways
 # Source: https://leetcode.com/problems/decode-ways/
+# Difficulty: Medium
 # Topic: Dynamic Programming, String
 # Status: ✅ Done
 

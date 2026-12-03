@@ -79,6 +79,7 @@ export function bindIndexEvents({
         if (type === "lang") state.languages = state.languages.filter((x) => x !== val);
         if (type === "topic") state.topics = state.topics.filter((x) => x !== val);
         if (type === "platform") state.platforms = state.platforms.filter((x) => x !== val);
+        if (type === "difficulty") state.difficulties = state.difficulties.filter((x) => x !== val);
         if (type === "flag") state.flags = state.flags.filter((x) => x !== val);
         state.page = 1;
         onSyncPickers();

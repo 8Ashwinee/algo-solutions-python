@@ -1,5 +1,6 @@
 # Problem: Valid Number
 # Source: https://leetcode.com/problems/valid-number/
+# Difficulty: Hard
 # Note: Solves the Valid Number problem
 # Description:
 # A valid number can be split up into these components (in order):

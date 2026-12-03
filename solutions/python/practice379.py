@@ -1,5 +1,6 @@
 # Problem: Spiral Matrix
 # Source: https://leetcode.com/problems/spiral-matrix/
+# Difficulty: Medium
 
 class Solution(object):
     def spiralOrder(self, matrix):

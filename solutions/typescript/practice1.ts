@@ -1,5 +1,6 @@
 // Problem: Valid Parentheses
 // Source: https://leetcode.com/problems/valid-parentheses/
+// Difficulty: Easy
 // Note: Use an array as a stack and a lookup object to match closing brackets
 // Time: O(n), Space: O(n)
 

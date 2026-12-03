@@ -7,6 +7,7 @@ on:
     paths:
       - 'solutions/**'
       - 'tests/**'
+      - 'scripts/difficulty.py'
       - '.github/scripts/generate-index.py'
   workflow_dispatch:
 

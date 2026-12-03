@@ -22,6 +22,9 @@
     --success: #00c48c;
     --success-dim: rgba(0, 196, 140, 0.14);
     --warning: #ffb300;
+    --warning-dim: rgba(255, 179, 0, 0.14);
+    --danger: #ff4757;
+    --danger-dim: rgba(255, 71, 87, 0.14);
     --info: #3d8ef5;
 
     /* Syntax tokens */

@@ -1,5 +1,6 @@
 # Problem: Valid Parentheses
 # Source: https://leetcode.com/problems/valid-parentheses/
+# Difficulty: Easy
 # Note: Stack; push brackets, pop when a closer matches the top, string is valid if the stack ends empty
 # Complexity: O(n) time, O(n) space
 

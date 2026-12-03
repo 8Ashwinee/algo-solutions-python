@@ -1,5 +1,6 @@
 # Problem: First Matching Character From Both Ends
 # Source: https://leetcode.com/problems/first-matching-character-from-both-ends/
+# Difficulty: Easy
 # Note: Finds the smallest index where a character matches its mirrored character from the opposite end of the string.
 class Solution(object):
     def firstMatchingIndex(self, s):

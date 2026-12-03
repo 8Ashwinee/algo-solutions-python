@@ -1,5 +1,6 @@
 # Problem: Strip Comments
 # Source: https://www.codewars.com/kata/strip-comments
+# Difficulty: 4 kyu
 
 def strip_comments(strng, markers):
     arr = [s for s in strng.split('\n')]

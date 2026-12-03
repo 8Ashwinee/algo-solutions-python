@@ -1,5 +1,6 @@
 # Problem: Counting Bits
 # Source: https://leetcode.com/problems/counting-bits/
+# Difficulty: Easy
 # Note: Returns an array containing the number of set bits in the binary representation of every integer from 0 to n.
 from typing import List
 

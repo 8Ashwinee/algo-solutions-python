@@ -1,5 +1,6 @@
 # Problem: Range Sum of BST
 # Source: https://leetcode.com/problems/range-sum-of-bst/
+# Difficulty: Easy
 # Note: Calculates the sum of all BST node values within the inclusive range [low, high] using BFS traversal.
 from collections import deque
 class Solution(object):

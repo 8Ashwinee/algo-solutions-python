@@ -1,5 +1,6 @@
 # Problem: Finding 3-Digit Even Numbers
 # Source: https://leetcode.com/problems/finding-3-digit-even-numbers/
+# Difficulty: Easy
 
 from collections import Counter
 class Solution:

@@ -1,5 +1,6 @@
 # Problem: Stock Span Problem
 # Source: https://www.geeksforgeeks.org/problems/stock-span-problem-1587115621/1
+# Difficulty: Medium
 # Topic: Stack, Arrays
 # Status: DONE
 # Note: usus stack of indexes to find the sapan of each day's price.

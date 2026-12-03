@@ -1,5 +1,6 @@
 # Problem: Word Order
 # Source: https://www.hackerrank.com/challenges/word-order/problem
+# Difficulty: Medium
 # Note: Counts the occurrences of distinct words while preserving their order of first appearance.
 from collections import Counter
 arr = [input() for _ in range(int(input()))]

@@ -1,5 +1,6 @@
 # Problem: Regex Substitution
 # Source: https://www.hackerrank.com/challenges/re-sub-regex-substitution/problem
+# Difficulty: Medium
 # Note: Replaces && with and and || with or when surrounded by spaces using regular expressions.
 import re
 

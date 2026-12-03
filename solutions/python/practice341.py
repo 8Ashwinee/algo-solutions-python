@@ -1,5 +1,6 @@
 # Problem: Generate Parentheses
 # Source: https://leetcode.com/problems/generate-parentheses/
+# Difficulty: Medium
 
 class Solution(object):
     def generateParenthesis(self, n):

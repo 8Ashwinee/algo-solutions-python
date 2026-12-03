@@ -1,5 +1,6 @@
 # Problem: Difference Between Element Sum and Digit Sum of an Array
 # Source: https://leetcode.com/problems/difference-between-element-sum-and-digit-sum-of-an-array/
+# Difficulty: Easy
 # Note: Calculates the absolute difference between the sum of array elements and the sum of all their individual digits.
 class Solution:
     def differenceOfSum(self, nums) -> int:

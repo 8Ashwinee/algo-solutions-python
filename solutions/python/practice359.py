@@ -1,5 +1,6 @@
 # Problem: Two Characters
 # Source: https://www.hackerrank.com/challenges/two-characters/problem
+# Difficulty: Easy
 
 def alternate(s):
     ln = []

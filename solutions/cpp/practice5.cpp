@@ -1,5 +1,6 @@
 // Problem: Longest Consecutive Sequence
 // Source: https://leetcode.com/problems/longest-consecutive-sequence/
+// Difficulty: Medium
 // Topic: Hash Table, Arrays
 // Status: Done
 

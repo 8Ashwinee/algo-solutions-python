@@ -1,5 +1,6 @@
 # Problem: Find the Difference
 # Source: https://leetcode.com/problems/find-the-difference/
+# Difficulty: Easy
 
 class Solution(object):
     def findTheDifference(self, s, t):

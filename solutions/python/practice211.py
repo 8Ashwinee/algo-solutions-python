@@ -1,5 +1,6 @@
 # Problem: IP Validation
 # Source: https://www.codewars.com/kata/515decfd9dcfc23bb6000006
+# Difficulty: 6 kyu
 # Note: Validates IPv4 addresses by checking four numeric octets, their valid range, and the absence of leading zeros.
 # My waster unelegant solution
 import re

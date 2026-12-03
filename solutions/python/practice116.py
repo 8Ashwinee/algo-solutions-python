@@ -1,5 +1,6 @@
 # Problem: First Letter to Appear Twice
 # Source: https://leetcode.com/problems/first-letter-to-appear-twice/
+# Difficulty: Easy
 
 s = input('Enter a string: ')
 

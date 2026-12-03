@@ -1,5 +1,6 @@
 # Problem: Compress the String!
 # Source: https://www.hackerrank.com/challenges/compress-the-string/problem
+# Difficulty: Medium
 # Note: Compresses consecutive occurrences of digits into tuples containing their frequency and value.
 s = input()
 

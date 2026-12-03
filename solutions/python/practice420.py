@@ -1,5 +1,6 @@
 # Problem: Remove the parentheses
 # Source: https://www.codewars.com/kata/5f7c38eb54307c002a2b8cc8
+# Difficulty: 6 kyu
 # Note: Removes parenthesized text, including nested groups.
 # Status: Done
 

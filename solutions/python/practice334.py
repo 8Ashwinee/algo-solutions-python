@@ -1,5 +1,6 @@
 # Problem: Jump Game II
 # Source: https://leetcode.com/problems/jump-game-ii/
+# Difficulty: Medium
 
 class Solution:
     def jumps(self, arr):

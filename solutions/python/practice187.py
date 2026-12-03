@@ -1,5 +1,6 @@
 # Problem: Maximum Number of Words Found in Sentences
 # Source: https://leetcode.com/problems/maximum-number-of-words-found-in-sentences/
+# Difficulty: Easy
 # Note: Finds the maximum number of words present in any sentence using string splitting.
 class Solution(object):
     def mostWordsFound(self, sentences):

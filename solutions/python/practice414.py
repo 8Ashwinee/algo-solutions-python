@@ -1,5 +1,6 @@
 # Problem: Gas Station
 # Source: https://leetcode.com/problems/gas-station/
+# Difficulty: Medium
 # Note: Greedy tracking resets start index on deficit; a global gas/cost check rejects impossible circuits.
 # Status: ✅ Done
 

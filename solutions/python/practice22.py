@@ -1,5 +1,6 @@
 # Problem: Pascal Triangle
 # Source: https://leetcode.com/problems/pascals-triangle/
+# Difficulty: Easy
 
 ## Prints Pascal's Triangle with the number of rows entered by the user.
 # Each row starts and ends with 1.

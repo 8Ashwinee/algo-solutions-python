@@ -1,5 +1,6 @@
 # Problem: Jump Game
 # Source: https://leetcode.com/problems/jump-game/
+# Difficulty: Medium
 
 def can_jump(arr):
 

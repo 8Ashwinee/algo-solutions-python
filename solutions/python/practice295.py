@@ -1,5 +1,6 @@
 # Problem: Utopian Tree
 # Source: https://www.hackerrank.com/challenges/utopian-tree/problem
+# Difficulty: Easy
 # Note: Calculates tree height after n growth cycles, doubling in spring and increasing by 1 in summer.
 def utopianTree(n):
     res = 1

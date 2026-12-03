@@ -1,5 +1,6 @@
 # Problem: Trapping Rain Water
 # Source: https://leetcode.com/problems/trapping-rain-water/
+# Difficulty: Hard
 # Topic: Arrays, Two Pointers
 # Status: ✅ Done
 

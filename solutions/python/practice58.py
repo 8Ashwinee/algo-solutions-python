@@ -1,5 +1,6 @@
 # Problem: Backspace String Compare
 # Source: https://leetcode.com/problems/backspace-string-compare/
+# Difficulty: Easy
 # Note: Solves the Backspace String Compare problem
 # Description:
 # Given two strings s and t, return true if they are equal when both are typed into 

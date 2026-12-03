@@ -1,5 +1,6 @@
 # Problem: Water Bottles
 # Source: https://leetcode.com/problems/water-bottles/
+# Difficulty: Easy
 # Note: Calculates the maximum number of water bottles that can be consumed through repeated exchanges of empty bottles.
 class Solution(object):
     def numWaterBottles(self, numBottles, numExchange):

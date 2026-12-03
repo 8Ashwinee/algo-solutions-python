@@ -1,5 +1,6 @@
 # Problem: FizzBuzz with Twist
 # Source: https://leetcode.com/problems/fizz-buzz/
+# Difficulty: Easy
 
 def fizzbuzzpop(n):
     res = ""

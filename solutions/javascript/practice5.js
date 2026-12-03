@@ -1,5 +1,6 @@
 // Problem: Maximum Subarray
 // Source: https://leetcode.com/problems/maximum-subarray/
+// Difficulty: Medium
 // Topic: Dynamic Programming, Arrays
 
 function maxSubArray(nums) {

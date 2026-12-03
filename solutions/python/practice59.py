@@ -1,5 +1,6 @@
 # Problem: Buddy Strings
 # Source: https://leetcode.com/problems/buddy-strings/
+# Difficulty: Easy
 # Note: Solves the Buddy Strings problem
 # Description:
 # Given two strings a and b, return true if you can swap two letters in a so the result is equal to b,

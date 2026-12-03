@@ -1,5 +1,6 @@
 # Problem: Running Sum of 1D Array
 # Source: https://leetcode.com/problems/running-sum-of-1d-array/
+# Difficulty: Easy
 
 n = int(input('Enter the number of integers (N): '))
 print(f"Enter {n} integers:")

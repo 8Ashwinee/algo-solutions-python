@@ -1,5 +1,6 @@
 # Problem: Unique Paths II
 # Source: https://leetcode.com/problems/unique-paths-ii/
+# Difficulty: Medium
 # Note: Solves the Unique Paths II problem
 # Description:
 # You are given an m x n integer array obstacleGrid. There is a robot initially located at

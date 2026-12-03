@@ -1,5 +1,6 @@
 # Problem: Display the First Three Rows
 # Source: https://leetcode.com/problems/display-the-first-three-rows/
+# Difficulty: Easy
 # Note: Returns the first three rows of the employees DataFrame using Pandas iloc
 
 import pandas as pd

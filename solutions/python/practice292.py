@@ -1,5 +1,6 @@
 # Problem: The Hurdle Race
 # Source: https://www.hackerrank.com/challenges/the-hurdle-race/problem
+# Difficulty: Easy
 # Note: Calculates the minimum number of potion doses needed to clear the tallest hurdle.
 def hurdleRace(k, height):
     return max(height) - k if k < max(height) else 0

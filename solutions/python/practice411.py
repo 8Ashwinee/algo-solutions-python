@@ -1,5 +1,6 @@
 # Problem: Digit Frequency Score
 # Source: https://leetcode.com/problems/digit-frequency-score/
+# Difficulty: Easy
 # Note: Adding each digit once per occurrence is equivalent to weighting it by frequency.
 # Status: ✅ Done
 

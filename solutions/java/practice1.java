@@ -1,5 +1,6 @@
 // Problem: Valid Parentheses
 // Source: https://leetcode.com/problems/valid-parentheses/
+// Difficulty: Easy
 // Note: Use ArrayDeque as a stack and match each closer against the most recent opener
 // Time: O(n), Space: O(n)
 

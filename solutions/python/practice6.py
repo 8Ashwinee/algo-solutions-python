@@ -1,5 +1,6 @@
 # Problem: Jump Game
 # Source: https://leetcode.com/problems/jump-game/
+# Difficulty: Medium
 # Note: Solves the Jump Game problem
 # Time: O(n), Space: O(1)
 # Topic: arrays, greedy

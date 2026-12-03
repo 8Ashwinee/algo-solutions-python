@@ -1,5 +1,6 @@
 # Problem: Happy Number
 # Source: https://leetcode.com/problems/happy-number/
+# Difficulty: Easy
 
 class Solution:
     def isHappy(self, n: int) -> bool:

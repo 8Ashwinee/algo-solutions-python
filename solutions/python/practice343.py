@@ -1,5 +1,6 @@
 # Problem: Sort 0s, 1s and 2s
 # Source: https://www.geeksforgeeks.org/problems/sort-an-array-of-0s-1s-and-2s4231/1
+# Difficulty: Medium
 # Note: Sorts an array containing only 0s, 1s, and 2s in ascending order by counting their occurrences.
 class Solution:
     def sort012(self, arr):

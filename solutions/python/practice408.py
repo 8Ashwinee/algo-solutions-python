@@ -1,5 +1,6 @@
 # Problem: Count Triplets
 # Source: https://www.hackerrank.com/challenges/count-triplets-1/problem
+# Difficulty: Medium
 # Note: Count partial triplets waiting for each next value in one left-to-right pass
 # Time: O(n) expected, Space: O(n)
 

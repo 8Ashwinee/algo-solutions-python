@@ -1,5 +1,6 @@
 # Problem: So Many Permutations!
 # Source: https://www.codewars.com/kata/5254ca2719453dcc0b00027d
+# Difficulty: 4 kyu
 # Note: Generates all unique permutations of a non-empty input string.
 
 from itertools import permutations as p

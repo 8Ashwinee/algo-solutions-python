@@ -1,5 +1,6 @@
 # Problem: Palindrome Number
 # Source: https://leetcode.com/problems/palindrome-number/
+# Difficulty: Easy
 
 
 def is_palindrome(value):

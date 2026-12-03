@@ -1,5 +1,6 @@
 # Problem: Valid Sudoku
 # Source: https://leetcode.com/problems/valid-sudoku/
+# Difficulty: Medium
 
 class Solution(object):
     def isValidSudoku(self, board):

@@ -1,5 +1,6 @@
 //Problem: Valid Parentheses
 //Source: https://leetcode.com/problems/valid-parentheses/
+//Difficulty: Easy
 //Note: Go implementation using a stack
 
 package main

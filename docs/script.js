@@ -25,6 +25,7 @@ let state = readStateFromUrl();
 let isMoreLangsOpen = false;
 let topicPicker = null;
 let platformPicker = null;
+let difficultyPicker = null;
 let extraPicker = null;
 
 document.addEventListener("DOMContentLoaded", async () => {
@@ -90,6 +91,16 @@ function initPickers() {
         },
     });
 
+    difficultyPicker = new MultiPicker(document.getElementById("difficultyPicker"), {
+        label: "Difficulty",
+        onChange: (difficulties) => {
+            state.difficulties = difficulties;
+            state.page = 1;
+            renderAll();
+            writeStateToUrl(state);
+        },
+    });
+
     extraPicker = new MultiPicker(document.getElementById("extraPicker"), {
         label: "Filters",
         onChange: (flags) => {
@@ -132,6 +143,9 @@ function populatePickerOptions() {
     platformPicker.setOptions(
         store.getPlatformCounts().map(({ platform, count }) => ({ value: platform, label: platform, count }))
     );
+    difficultyPicker.setOptions(
+        store.getDifficultyCounts().map(({ difficulty, count }) => ({ value: difficulty, label: difficulty, count }))
+    );
     extraPicker.setOptions(FLAG_OPTIONS);
 }
 
@@ -139,6 +153,7 @@ function applyStateToControls() {
     document.getElementById("searchInput").value = state.query;
     topicPicker.setValue(state.topics, state.topicMode);
     platformPicker.setValue(state.platforms);
+    difficultyPicker.setValue(state.difficulties);
     extraPicker.setValue(state.flags);
     document.getElementById("viewProblemsBtn").setAttribute("aria-pressed", state.view === "problems" ? "true" : "false");
     document.getElementById("viewFilesBtn").setAttribute("aria-pressed", state.view === "files" ? "true" : "false");
@@ -150,6 +165,7 @@ function resetFilters() {
     state.topics = [];
     state.topicMode = "any";
     state.platforms = [];
+    state.difficulties = [];
     state.flags = [];
     state.page = 1;
     isMoreLangsOpen = false;
@@ -175,7 +191,7 @@ function renderAll() {
     renderActiveFilters(document.getElementById("activeFiltersBar"), state, FLAG_LABELS);
 
     const hasActiveFilter = Boolean(
-        state.query || state.languages.length || state.topics.length || state.platforms.length || state.flags.length
+        state.query || state.languages.length || state.topics.length || state.platforms.length || state.difficulties.length || state.flags.length
     );
     document.getElementById("resetFiltersBtn").hidden = !hasActiveFilter;
 

@@ -1,5 +1,6 @@
 // Problem: Maximum Product Subarray
 // Source: https://leetcode.com/problems/maximum-product-subarray/
+// Difficulty: Medium
 // Topic: Dynamic Programming, Arrays
 // Status: ✅ Done
 

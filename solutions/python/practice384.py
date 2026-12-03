@@ -1,5 +1,6 @@
 # Problem: Counting Sort 1
 # Source: https://www.hackerrank.com/challenges/countingsort1/problem
+# Difficulty: Easy
 
 from collections import Counter
 def countingSort(arr):

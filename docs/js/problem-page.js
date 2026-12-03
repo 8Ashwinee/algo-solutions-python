@@ -8,6 +8,7 @@ import {
     REPO_ROOT_URL,
     repoFileUrl,
 } from "./languages.js";
+import { renderDifficultyBadge } from "./views.js";
 
 const COPY_ICON = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>`;
 const SPLIT_ICON = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"></rect><line x1="12" y1="3" x2="12" y2="21"></line></svg>`;
@@ -111,6 +112,14 @@ async function renderPage() {
         ? [{ slot: "left", sol: activeLeft }, { slot: "right", sol: activeRight }]
         : [{ slot: "left", sol: activeLeft }];
 
+    const activeDifficulty = activeLeft.difficulty !== "Unspecified" ? activeLeft.difficulty : problem.difficulty;
+    const activeDifficultyLabel = activeLeft.difficulty !== "Unspecified"
+        ? activeLeft.difficultyLabel
+        : problem.difficultyLabel;
+    const difficultyMetaHtml = activeDifficulty && activeDifficulty !== "Unspecified"
+        ? `<span>${renderDifficultyBadge(activeDifficulty, activeDifficultyLabel)}</span>`
+        : "";
+
     pageEl.innerHTML = `
         <div class="problem-page-nav">
             <a class="back-link" href="./" id="backToIndexLink">${BACK_ICON} Back to problems</a>
@@ -119,6 +128,7 @@ async function renderPage() {
             <div>
                 <h1 class="page-title" id="inspectorTitle">${escapeHtml(problem.title)}</h1>
                 <div class="page-meta">
+                    ${difficultyMetaHtml}
                     <span>${solutions.length} ${solutions.length === 1 ? "implementation" : "implementations"}</span>
                     <span>${problem.languageCount} ${problem.languageCount === 1 ? "language" : "languages"}</span>
                     <span>${escapeHtml(problem.topics.join(", "))}</span>

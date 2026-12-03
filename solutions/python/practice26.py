@@ -1,5 +1,6 @@
 # Problem: Integer to Roman
 # Source: https://leetcode.com/problems/integer-to-roman/
+# Difficulty: Medium
 # Note: Greedy mapping of values to Roman numeral symbols
 #
 # Description:

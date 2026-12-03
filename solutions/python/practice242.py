@@ -1,5 +1,6 @@
 # Problem: Height Checker
 # Source: https://leetcode.com/problems/height-checker/
+# Difficulty: Easy
 # Note: Counts the positions where the original height order differs from the sorted expected order.
 class Solution(object):
     def heightChecker(self, heights):

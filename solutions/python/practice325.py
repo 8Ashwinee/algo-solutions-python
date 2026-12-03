@@ -1,5 +1,6 @@
 # Problem: Counting Words With a Given Prefix
 # Source: https://leetcode.com/problems/counting-words-with-a-given-prefix/
+# Difficulty: Easy
 
 class Solution:
     def prefixCount(self, words, pref: str) -> int:

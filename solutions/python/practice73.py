@@ -1,5 +1,6 @@
 # Problem: 10,001st Prime
 # Source: https://projecteuler.net/problem=7
+# Difficulty: 1%
 # Note: Finds the nth prime number using trial division up to the square root.
 # Description:
 # Given a positive integer n, find the nth prime number. A prime number is a natural number greater

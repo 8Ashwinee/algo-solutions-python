@@ -1,4 +1,4 @@
-name: Auto-create issue for in-progress solutions
+name: Auto-create issues for flagged solutions
 
 on:
   push:
@@ -45,3 +45,14 @@ jobs:
         run: |
           set -euo pipefail
           python3 .github/scripts/create_in_progress_issues.py
+
+      - name: Check for missing difficulty headers and create issues
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          BEFORE_SHA: ${{ github.event.before }}
+          AFTER_SHA: ${{ github.sha }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          set -euo pipefail
+          python3 .github/scripts/create_missing_difficulty_issues.py

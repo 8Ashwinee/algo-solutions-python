@@ -1,5 +1,6 @@
 # Problem: Kth Largest in a Stream
 # Source: https://www.geeksforgeeks.org/dsa/kth-largest-element-in-a-stream/
+# Difficulty: Medium
 # Note: Finds the kth largest element after each insertion using a min-heap of size k.
 import heapq
 class Solution:

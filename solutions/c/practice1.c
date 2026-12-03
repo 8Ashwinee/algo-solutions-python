@@ -1,6 +1,7 @@
 /**
  * Problem: N-Queens II
  * Source: https://leetcode.com/problems/n-queens-ii/
+ * Difficulty: Hard
  * Note: A simple solution in C. There is probably room to optimize though.
  */
 

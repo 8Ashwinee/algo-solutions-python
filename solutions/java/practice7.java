@@ -1,5 +1,6 @@
 // Problem: Merge Two Sorted Lists
 // Source: https://leetcode.com/problems/merge-two-sorted-lists/
+// Difficulty: Easy
 // Topic: Linked List
 // Status: ✅ Done
 

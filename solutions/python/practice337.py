@@ -1,5 +1,6 @@
 # Problem: Merge Intervals
 # Source: https://leetcode.com/problems/merge-intervals/
+# Difficulty: Medium
 
 class Solution:
     def merge(self, intervals):

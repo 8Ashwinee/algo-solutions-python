@@ -1,5 +1,6 @@
 ﻿// Problem: Two Sum
 // Source: https://leetcode.com/problems/two-sum/
+// Difficulty: Easy
 // Note: Uses an unordered_map for efficient O(n) lookup.
 
 #include <iostream>

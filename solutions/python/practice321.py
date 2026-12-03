@@ -1,5 +1,6 @@
 # Problem: Split the Array
 # Source: https://leetcode.com/problems/split-the-array/
+# Difficulty: Easy
 # Note: Checks whether an array can be divided into two equal-sized arrays, each containing distinct elements.
 from collections import Counter
 class Solution:

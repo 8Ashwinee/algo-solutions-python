@@ -1,5 +1,6 @@
 # Problem: Area of a Square
 # Source: https://www.codewars.com/kata/5748838ce2fab90b86001b1a
+# Difficulty: 8 kyu
 # Note: Calculates the area of a square using the circumference of its circumscribed circle.
 from math import pi
 def square_area(A):

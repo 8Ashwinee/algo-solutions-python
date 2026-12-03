@@ -1,5 +1,6 @@
 // Problem: Valid Palindrome
 // Source: https://leetcode.com/problems/valid-palindrome/
+// Difficulty: Easy
 // Topic: Two Pointers, String
 
 #include <string>

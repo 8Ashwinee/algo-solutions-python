@@ -1,5 +1,6 @@
 # Problem: N-Queens II (count solutions)
 # Source: https://leetcode.com/problems/n-queens-ii/
+# Difficulty: Hard
 # Topic: Recursion, Backtracking
 #
 # Goal:

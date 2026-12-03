@@ -1,5 +1,6 @@
 # Problem: collections.Counter()
 # Source: https://www.hackerrank.com/challenges/collections-counter/problem
+# Difficulty: Easy
 # Note: Tracks available shoe sizes and calculates total earnings from customer purchases.
 
 from collections import Counter

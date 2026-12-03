@@ -1,5 +1,6 @@
 # Problem: Reverse Integer
 # Source: https://leetcode.com/problems/reverse-integer/
+# Difficulty: Medium
 # Note: Solves the Reverse Integer problem
 # Description:
 # Given a 32-bit signed integer, reverse digits of an integer.

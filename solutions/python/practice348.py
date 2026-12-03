@@ -1,5 +1,6 @@
 # Problem: Print n to 1 without loop
 # Source: https://www.geeksforgeeks.org/problems/print-n-to-1-without-loop/1
+# Difficulty: Basic
 # Note: Prints numbers from n down to 1 without using loops, using recursion.
 class Solution:
     def printNos(self, n):

@@ -1,5 +1,6 @@
 # Problem: 1000-digit Fibonacci Number
 # Source: https://projecteuler.net/problem=25
+# Difficulty: 5%
 # Return the first 1000-digit fibonacci number index
 
 a, b = 0, 1

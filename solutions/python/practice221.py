@@ -1,5 +1,6 @@
 # Problem: Playing with Passphrases
 # Source: https://www.codewars.com/kata/559536379512a64472000053
+# Difficulty: 6 kyu
 # Note: Shifts each word by its position and alternates the case of its letters.
 # Status: ✅ Done
 def play_pass(s, n):

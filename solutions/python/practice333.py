@@ -1,5 +1,6 @@
 # Problem: Bigger is Greater
 # Source: https://www.hackerrank.com/challenges/bigger-is-greater/problem
+# Difficulty: Medium
 
 # Not my Sol;
 def biggerIsGreater(w):

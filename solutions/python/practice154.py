@@ -1,5 +1,6 @@
 # Problem: Running Sum of 1d Array
 # Source: https://leetcode.com/problems/running-sum-of-1d-array/
+# Difficulty: Easy
 # Note: Sum each prefix slice to build the running sums.
 
 class Solution(object):

@@ -1,5 +1,6 @@
 # Problem: Spiral Matrix 2
 # Source: https://leetcode.com/problems/spiral-matrix-ii/
+# Difficulty: Medium
 
 def spiralMatrix(n):
     """Return an n x n matrix filled with 1..n^2 in spiral order."""

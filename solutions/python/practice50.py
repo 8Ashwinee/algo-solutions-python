@@ -1,5 +1,6 @@
 # Problem: Longest Common Prefix
 # Source: https://leetcode.com/problems/longest-common-prefix/
+# Difficulty: Easy
 # Note: Solves the Longest Common Prefix problem
 # Description:
 # Write a function to find the longest common prefix string amongst an array of strings.

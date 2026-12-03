@@ -1,5 +1,6 @@
 # Problem: Split a String in Balanced Strings
 # Source: https://leetcode.com/problems/split-a-string-in-balanced-strings/
+# Difficulty: Easy
 # Note: Finds the maximum number of balanced substrings with equal numbers of L and R.
 
 class Solution(object):

@@ -1,5 +1,6 @@
 # Problem: Between Two Sets
 # Source: https://www.hackerrank.com/challenges/between-two-sets/problem
+# Difficulty: Easy
 # Note: Counts integers that are divisible by every element in the first array and divide every element in the second array.
 def getTotalX(a, b):
     ar = []

@@ -1,5 +1,6 @@
 // Problem: Best Time to Buy and Sell Stock
 // Source: https://leetcode.com/problems/best-time-to-buy-and-sell-stock/
+// Difficulty: Easy
 // Note: Track the minimum price seen so far and update maximum profit in a single pass
 
 class Solution {

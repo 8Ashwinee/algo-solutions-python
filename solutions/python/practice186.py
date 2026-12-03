@@ -1,5 +1,6 @@
 # Problem: Count the Digits That Divide a Number
 # Source: https://leetcode.com/problems/count-the-digits-that-divide-a-number/
+# Difficulty: Easy
 # Note: Counts how many digits of a number divide the original number without a remainder.
 class Solution(object):
     def countDigits(self, num):

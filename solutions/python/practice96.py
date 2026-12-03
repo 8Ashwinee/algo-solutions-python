@@ -1,5 +1,6 @@
 # Problem: Count Elements Smaller Than Current Element
 # Source: https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/
+# Difficulty: Easy
 
 n = int(input('Enter the number of elements: '))
 print(f'Enter {n} integers:')

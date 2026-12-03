@@ -1,5 +1,6 @@
 // Problem: Two Sum
 // Source: https://leetcode.com/problems/two-sum/
+// Difficulty: Easy
 // Topic: Hash Table, Arrays
 
 function twoSum(nums, target) {

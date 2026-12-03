@@ -1,5 +1,6 @@
 # Problem: 3Sum Closest
 # Source: https://leetcode.com/problems/3sum-closest/
+# Difficulty: Medium
 
 def three_sum(arr, target):
 

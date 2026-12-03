@@ -6,6 +6,7 @@ on:
       - main
     paths:
       - "solutions/**"
+      - "scripts/difficulty.py"
       - "scripts/generate_topics_index.py"
   workflow_dispatch:
 

@@ -1,5 +1,6 @@
 # Problem: Square Root
 # Source: https://www.geeksforgeeks.org/problems/square-root/1
+# Difficulty: Easy
 # Note: Returns the floor value of the square root of a given positive integer.
 class Solution:
     def floorSqrt(self, n): 

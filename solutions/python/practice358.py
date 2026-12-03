@@ -1,5 +1,6 @@
 # Problem: ACM ICPC Team
 # Source: https://www.hackerrank.com/challenges/acm-icpc-team/problem
+# Difficulty: Easy
 
 def acmTeam(topic):
     n = len(topic)

@@ -1,5 +1,6 @@
 # Problem: Sum of Values at Indices With K Set Bits
 # Source: https://leetcode.com/problems/sum-of-values-at-indices-with-k-set-bits/
+# Difficulty: Easy
 
 class Solution:
     def sumIndicesWithKSetBits(self, nums, k) -> int:

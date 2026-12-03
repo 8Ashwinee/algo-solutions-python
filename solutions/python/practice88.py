@@ -1,5 +1,6 @@
 # Problem: Sum of Multiples of 3, 5, or 7
 # Source: https://leetcode.com/problems/sum-multiples/
+# Difficulty: Easy
 
 n = int(input('Enter a positive integer n: '))
 sums = 0

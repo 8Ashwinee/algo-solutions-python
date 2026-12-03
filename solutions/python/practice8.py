@@ -1,5 +1,6 @@
 # Problem: Insert Interval
 # Source: https://leetcode.com/problems/insert-interval/
+# Difficulty: Medium
 # Note: Solves the Insert Interval problem
 # Topic: arrays, intervals
 # Description:

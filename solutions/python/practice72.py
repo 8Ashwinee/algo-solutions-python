@@ -1,5 +1,6 @@
 # Problem: Clear Digits
 # Source: https://leetcode.com/problems/clear-digits/
+# Difficulty: Easy
 # Note: Removes each digit and the closest remaining non-digit character to its left.
 # Description:
 # Given a string s, remove all digits from the string. When a digit is encountered, 

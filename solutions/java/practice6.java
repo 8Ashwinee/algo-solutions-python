@@ -1,5 +1,6 @@
 // Problem: Valid Anagram
 // Source: https://leetcode.com/problems/valid-anagram/
+// Difficulty: Easy
 // Topic: String, Hash Table
 
 class Solution {

@@ -1,5 +1,6 @@
 # Problem: Sum of Multiples
 # Source: https://leetcode.com/problems/sum-multiples/
+# Difficulty: Easy
 # Note: Calculates the sum of all numbers from 1 to n that are divisible by 3, 5, or 7.
 class Solution(object):
     def sumOfMultiples(self, n):

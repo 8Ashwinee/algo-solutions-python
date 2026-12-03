@@ -1,5 +1,6 @@
 # Problem: Power of 2
 # Source: https://www.geeksforgeeks.org/problems/power-of-2-1587115620/1
+# Difficulty: Basic
 # Note: Checks whether a non-negative integer is an exact power of 2.
 class Solution:
     def isPowerofTwo(self, n):

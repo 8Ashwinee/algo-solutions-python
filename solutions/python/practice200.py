@@ -1,5 +1,6 @@
 # Problem: Final Array State After K Multiplication Operations I
 # Source: https://leetcode.com/problems/final-array-state-after-k-multiplication-operations-i/
+# Difficulty: Easy
 # Note: Repeatedly multiplies the first occurrence of the minimum array element by the given multiplier for k operations.
 class Solution(object):
     def getFinalState(self, nums, k, multiplier):

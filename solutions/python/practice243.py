@@ -1,5 +1,6 @@
 # Problem: Human readable duration format
 # Source: https://www.codewars.com/kata/52742f58faf5485cae000b9a
+# Difficulty: 4 kyu
 # Note: Converts seconds into a human-readable duration using years, days, hours, minutes and seconds.
 def format_duration(seconds):
     m, s = divmod(seconds, 60)

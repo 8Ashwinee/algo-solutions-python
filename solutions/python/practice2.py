@@ -1,5 +1,6 @@
 # Problem: Maximum Subarray
 # Source: https://leetcode.com/problems/maximum-subarray/
+# Difficulty: Medium
 # Note: Use Kadane's algorithm to track the best sum ending at each element
 # Time: O(n), Space: O(n) because nums[1:] creates a copy
 # Topic: arrays, dp

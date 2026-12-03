@@ -1,5 +1,6 @@
 # Problem: Consonant value
 # Source: https://www.codewars.com/kata/59c633e7dcc4053512000073
+# Difficulty: 6 kyu
 # Note: Finds consecutive consonant substrings, calculates their alphabetical values, and returns the maximum sum.
 def solve(s):
     words = []

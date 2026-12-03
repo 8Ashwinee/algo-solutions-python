@@ -1,5 +1,6 @@
 # Problem: Ice Cream Parlor
 # Source: https://www.hackerrank.com/challenges/icecream-parlor/problem
+# Difficulty: Easy
 # Topic: Search, Hash Table
 
 def icecream_parlor(m, arr):

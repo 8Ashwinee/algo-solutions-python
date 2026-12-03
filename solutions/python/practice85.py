@@ -1,5 +1,6 @@
 # Problem: Maximum Area of Longest Diagonal Rectangle
 # Source: https://leetcode.com/problems/maximum-area-of-longest-diagonal-rectangle/
+# Difficulty: Easy
 
 n = int(input("Enter the number of rectangles: "))
 

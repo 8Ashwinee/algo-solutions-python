@@ -1,5 +1,6 @@
 # Problem: Char Code Calculation
 # Source: https://www.codewars.com/kata/char-code-calculation/
+# Difficulty: 7 kyu
 # Note: Calculates the difference between digit sums before and after replacing 7 with 1 in concatenated ASCII codes. 
 
 def calc(x):

@@ -1,5 +1,6 @@
 # Problem: Persistent Bugger.
 # Source: https://www.codewars.com/kata/55bf01e5a717a0d57e0000ec
+# Difficulty: 6 kyu
 # Note: Counts how many times the digits must be multiplied to reduce a number to one digit.
 # Description:
 # Given a positive integer n, repeatedly multiply its digits until you get a single digit.

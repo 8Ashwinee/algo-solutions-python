@@ -1,5 +1,6 @@
 # Problem: Combination Sum
 # Source: https://leetcode.com/problems/combination-sum/
+# Difficulty: Medium
 
 class Solution(object):
     def combinationSum(self, candidates, target):

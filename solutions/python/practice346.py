@@ -1,5 +1,6 @@
 # Problem: Binary to Decimal
 # Source: https://www.geeksforgeeks.org/problems/binary-number-to-decimal-number3525/1
+# Difficulty: Basic
 # Note: Converts a binary number represented as a string into its decimal equivalent using Python's int() function.
 class Solution:
     def binary_to_decimal(self, B):

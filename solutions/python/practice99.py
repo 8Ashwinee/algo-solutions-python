@@ -1,5 +1,6 @@
 # Problem: Calculate H-Index
 # Source: https://leetcode.com/problems/h-index/
+# Difficulty: Medium
 # Note: Print the h-index threshold instead of the citation count.
 
 n = int(input('Enter the number of papers: '))

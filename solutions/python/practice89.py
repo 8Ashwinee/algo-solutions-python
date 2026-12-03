@@ -1,5 +1,6 @@
 # Problem: Find Strings Containing a Specific Character
 # Source: https://leetcode.com/problems/find-words-containing-character/
+# Difficulty: Easy
 
 n = int(input('Enter the number of strings: '))
 print(f'Enter {n} strings:')

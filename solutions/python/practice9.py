@@ -1,5 +1,6 @@
 # Problem: Length of Last Word
 # Source: https://leetcode.com/problems/length-of-last-word/
+# Difficulty: Easy
 # Note: Solves the Length of Last Word problem
 # Topic: strings
 # Description:

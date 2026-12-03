@@ -1,5 +1,6 @@
 # Problem: Largest Prime Factor
 # Source: https://projecteuler.net/problem=3
+# Difficulty: 1%
 # Topic: Math, Number Theory
 # Status: ✅ Done
 

@@ -1,5 +1,6 @@
 # Problem: Valid Palindrome
 # Source: https://leetcode.com/problems/valid-palindrome/
+# Difficulty: Easy
 # Note: Removes non-alphanumeric characters, converts the remaining characters to lowercase, and checks whether the resulting string reads the same forwards and backwards.
 def palindrome(s):
     new_s = ''.join(c for c in s if c.isalpha() or c.isdigit()).lower()

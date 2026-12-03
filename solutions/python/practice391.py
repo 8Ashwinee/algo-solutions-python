@@ -1,5 +1,6 @@
 # Problem: Most frequently used words in a text
 # Source: https://www.codewars.com/kata/most-frequently-used-words-in-a-text
+# Difficulty: 4 kyu
 
 from collections import Counter
 import re

@@ -1,5 +1,6 @@
 # Problem: Subsets
 # Source: https://leetcode.com/problems/subsets/
+# Difficulty: Medium
 # Note: Generates all possible subsets of an array using an iterative approach.
 
 class Solution(object):

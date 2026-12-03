@@ -1,5 +1,6 @@
 # Problem: Circular Array Rotation
 # Source: https://www.hackerrank.com/challenges/circular-array-rotation/problem
+# Difficulty: Easy
 # Note: Rotate the array right by k positions (k reduced modulo the length), then answer each query by index
 
 def circularArrayRotation(a, k, queries):

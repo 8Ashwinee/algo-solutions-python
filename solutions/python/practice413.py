@@ -1,5 +1,6 @@
 # Problem: Daily Temperatures
 # Source: https://leetcode.com/problems/daily-temperatures/
+# Difficulty: Medium
 # Note: Use a monotonic stack to find the next warmer day in O(n) time.
 # Status: ✅ Done
 

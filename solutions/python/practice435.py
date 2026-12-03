@@ -1,5 +1,6 @@
 # Problem: Rotting Oranges
 # Source: https://leetcode.com/problems/rotting-oranges/
+# Difficulty: Medium
 # Topic: BFS, Matrix
 
 from collections import deque

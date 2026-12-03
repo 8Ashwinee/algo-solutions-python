@@ -1,5 +1,6 @@
 # Problem: Course Schedule
 # Source: https://leetcode.com/problems/course-schedule/
+# Difficulty: Medium
 # Topic: Graph, Topological Sort
 
 def can_finish(numCourses, prerequisites):

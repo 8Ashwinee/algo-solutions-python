@@ -1,5 +1,6 @@
 # Problem: Largest Local Values in a Matrix
 # Source: https://leetcode.com/problems/largest-local-values-in-a-matrix/
+# Difficulty: Easy
 # Note: Finds the maximum value in every contiguous 3x3 submatrix.
 
 class Solution(object):

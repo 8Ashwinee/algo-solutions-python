@@ -1,5 +1,6 @@
 # Problem: Product of consecutive Fib numbers
 # Source: https://www.codewars.com/kata/5541f58a944b85ce6d00006a
+# Difficulty: 5 kyu
 # Note: Generates consecutive Fibonacci numbers until their product is greater than or equal to the target, then returns the pair and a boolean indicating whether the product matches.
 def product_fib(_prod):
     a, b = 0, 1

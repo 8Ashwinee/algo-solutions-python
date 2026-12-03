@@ -1,5 +1,6 @@
 # Problem: Sort Array by Increasing Frequency
 # Source: https://leetcode.com/problems/sort-array-by-increasing-frequency/
+# Difficulty: Easy
 
 from collections import Counter
 class Solution(object):

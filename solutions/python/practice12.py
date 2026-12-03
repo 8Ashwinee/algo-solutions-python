@@ -1,5 +1,6 @@
 # Problem: Reverse String II
 # Source: https://leetcode.com/problems/reverse-string-ii/
+# Difficulty: Easy
 # Note: Solves the Reverse String II problem
 # Time: O(n), Space: O(n)
 # Description:

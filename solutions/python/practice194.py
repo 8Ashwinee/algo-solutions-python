@@ -1,5 +1,6 @@
 # Problem: Sort by binary ones
 # Source: https://www.codewars.com/kata/59eb28fb0a2bffafbb0000d6
+# Difficulty: 7 kyu
 # Note: Sorts numbers by descending count of binary ones, then by binary length and numeric value.
 
 def sort_by_binary_ones (numList): 

@@ -1,5 +1,6 @@
 # Problem: Non-unique Elements
 # Source: https://py.checkio.org/en/mission/non-unique-elements/
+# Difficulty: Elementary+
 # Note: Removes elements that occur only once while preserving the original order.
 # Description:
 # Given an array of integers, return a new array containing only the elements that 

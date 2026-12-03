@@ -1,5 +1,6 @@
 # Problem: Return the Missing Element
 # Source: https://www.codewars.com/kata/5299413901337c637e000004
+# Difficulty: 7 kyu
 # Note: Finds the missing digit from a sequence containing digits 0 through 9 using sorting or the difference between the expected and actual sums.
 # My solution
 def get_missing_element(seq): 

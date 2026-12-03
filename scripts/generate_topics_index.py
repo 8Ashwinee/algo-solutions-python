@@ -4,10 +4,16 @@
 from __future__ import annotations
 
 import re
+import sys
 from collections import defaultdict
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
+
+from scripts.difficulty import DIFFICULTY_TIERS, normalize_difficulty  # noqa: E402
+
 SOLUTIONS_DIR = REPO_ROOT / "solutions"
 TOPICS_FILE = REPO_ROOT / "TOPICS.md"
 
@@ -92,10 +98,12 @@ def parse_solution_file(path: Path) -> dict[str, str]:
     source = ""
     note = ""
     declared_topic = ""
+    raw_difficulty = ""
     found_problem_line = False
     found_source_line = False
     found_note_line = False
     found_topic_line = False
+    found_difficulty_line = False
 
     for line in lines:
         if not found_problem_line:
@@ -121,6 +129,11 @@ def parse_solution_file(path: Path) -> dict[str, str]:
             if topic_match:
                 found_topic_line = True
                 declared_topic = topic_match.group(1).strip()
+        if not found_difficulty_line:
+            diff_match = re.match(comment_pat + r"Difficulty:\s*(.*?)\s*(?:\*/)?$", line, re.IGNORECASE)
+            if diff_match:
+                found_difficulty_line = True
+                raw_difficulty = diff_match.group(1).strip()
         if re.search(
             comment_pat + r"(?:Status:\s*.*(?:in progress|needs|incomplete)|TODO\b).*",
             line, re.IGNORECASE,
@@ -135,6 +148,13 @@ def parse_solution_file(path: Path) -> dict[str, str]:
     # A file satisfies the third header requirement with EITHER Note or Topic.
     has_third_field = (found_note_line and note) or (found_topic_line and declared_topic)
 
+    difficulty, difficulty_label = normalize_difficulty(raw_difficulty)
+    difficulty_display = (
+        f"{difficulty} ({difficulty_label})"
+        if difficulty_label and difficulty_label.lower() != difficulty.lower()
+        else difficulty
+    )
+
     # Flag files whose headers are present but empty or missing
     if status not in ("In Progress / Needs Work", "Empty (0 bytes)", "Stub (<5 lines)"):
         missing_parts = []
@@ -142,10 +162,16 @@ def parse_solution_file(path: Path) -> dict[str, str]:
             missing_parts.append("Source (blank)")
         if found_note_line and not note and not found_topic_line:
             missing_parts.append("Note (blank)")
+        if found_difficulty_line and not raw_difficulty:
+            missing_parts.append("Difficulty (blank)")
+        elif found_difficulty_line and raw_difficulty and difficulty == "Unspecified":
+            missing_parts.append("Difficulty (unrecognized)")
         # Also flag fields that are entirely absent when the file has code
         if has_code:
             if not found_source_line:
                 missing_parts.append("Source (missing)")
+            if not found_difficulty_line:
+                missing_parts.append("Difficulty (missing)")
             if not has_third_field:
                 missing_parts.append("Note or Topic (missing)")
         if missing_parts:
@@ -155,7 +181,7 @@ def parse_solution_file(path: Path) -> dict[str, str]:
     if not found_problem_line or not problem:
         for candidate in non_empty[:6]:
             if re.match(comment_pat + r"[A-Za-z0-9]", candidate) and not re.search(
-                r"(?:source|note|status|topic|description):", candidate, re.IGNORECASE
+                r"(?:source|note|status|topic|description|difficulty):", candidate, re.IGNORECASE
             ):
                 cleaned = re.sub(comment_pat + r"(?:📜\s*)?", "", candidate)
                 cleaned = re.sub(
@@ -188,6 +214,8 @@ def parse_solution_file(path: Path) -> dict[str, str]:
         "path": relative_path,
         "problem": problem,
         "category": assigned_category,
+        "difficulty": difficulty,
+        "difficulty_display": difficulty_display,
         "status": status,
     }
 
@@ -233,18 +261,32 @@ def generate_topics_markdown() -> str:
         lines.append(f"- [{category}](#{anchor}) ({count})")
     lines.append("")
 
+    diff_counts: dict[str, int] = defaultdict(int)
+    for record in records:
+        diff_counts[record["difficulty"]] += 1
+
+    lines.extend([
+        "## Difficulty Breakdown",
+        "",
+        "Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFICULTY_RANKING.md)).",
+        "",
+    ])
+    for tier in DIFFICULTY_TIERS:
+        lines.append(f"- **{tier}**: {diff_counts.get(tier, 0)}")
+    lines.append("")
+
     for category in sorted_categories:
         items = sorted(by_category[category], key=lambda item: item["problem"].lower())
         lines.extend([
             f"## {category}",
             "",
-            "| Problem | Language | File | Status |",
-            "|---|---|---|---|",
+            "| Problem | Language | Difficulty | File | Status |",
+            "|---|---|---|---|---|",
         ])
         for item in items:
             prob_cell = item["problem"].replace("|", "\\|")
             lines.append(
-                f"| {prob_cell} | {item['language']} | [{item['file']}]({item['path']}) | {item['status']} |"
+                f"| {prob_cell} | {item['language']} | {item['difficulty_display']} | [{item['file']}]({item['path']}) | {item['status']} |"
             )
         lines.append("")
 

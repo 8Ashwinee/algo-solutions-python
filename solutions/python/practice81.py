@@ -1,5 +1,6 @@
 # Problem: Fibonacci Number
 # Source: https://leetcode.com/problems/fibonacci-number/
+# Difficulty: Easy
 # Note: Solves the Fibonacci Number problem
 # Description:
 # The Fibonacci numbers, commonly denoted F(n) form a sequence, called the Fibonacci sequence, 

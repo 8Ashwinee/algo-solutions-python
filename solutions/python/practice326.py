@@ -1,5 +1,6 @@
 # Problem: Minimum Sum of Four Digit Number After Splitting Digits
 # Source: https://leetcode.com/problems/minimum-sum-of-four-digit-number-after-splitting-digits/
+# Difficulty: Easy
 
 class Solution:
     def minimumSum(self, num: int) -> int:

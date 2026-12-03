@@ -1,5 +1,6 @@
 // Problem: Group Anagrams
 // Source: https://leetcode.com/problems/group-anagrams/
+// Difficulty: Medium
 // Topic: Hash Table, String
 // Status: IN PROGRESS
 

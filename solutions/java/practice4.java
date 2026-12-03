@@ -1,5 +1,6 @@
 // Problem: Contains Duplicate
 // Source: https://leetcode.com/problems/contains-duplicate/
+// Difficulty: Easy
 // Topic: Hash Table, Arrays
 
 import java.util.HashSet;

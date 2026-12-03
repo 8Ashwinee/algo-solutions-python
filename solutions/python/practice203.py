@@ -1,5 +1,6 @@
 # Problem: Time Delta
 # Source: https://www.hackerrank.com/challenges/python-time-delta/problem
+# Difficulty: Medium
 # Note: Calculates the absolute difference in seconds between two timestamps while accounting for timezone offsets.
 #!/bin/python3
 

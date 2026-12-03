@@ -1,5 +1,6 @@
 # Problem: Spiral Matrix Display
 # Source: https://leetcode.com/problems/spiral-matrix/description/
+# Difficulty: Medium
 # Note: Traverses a matrix in spiral order
 # Note: Returns all elements of a matrix in spiral order.
 

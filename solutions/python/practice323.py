@@ -1,5 +1,6 @@
 # Problem: Maximum 69 Number
 # Source: https://leetcode.com/problems/maximum-69-number/
+# Difficulty: Easy
 
 class Solution:
     def maximum69Number (self, num: int) -> int:

@@ -108,15 +108,16 @@ algo-solutions/
 
 For problems classified by topic, see [TOPICS.md](TOPICS.md).
 
-Each file includes the problem source and a topic or note at the top as a comment:
+Each file includes the problem source, difficulty, and a topic or note at the top as a comment:
 
 ```python
 # Problem: Two Sum
 # Source: https://leetcode.com/problems/two-sum
+# Difficulty: Easy
 # Topic: Hash Table, Arrays
 ```
 
-Or with `Note:` instead of `Topic:` — both are accepted.
+Or with `Note:` instead of `Topic:` — both are accepted. See [docs/DIFFICULTY_RANKING.md](docs/DIFFICULTY_RANKING.md) for how platform difficulty ranks normalize.
 
 ## Platforms
 

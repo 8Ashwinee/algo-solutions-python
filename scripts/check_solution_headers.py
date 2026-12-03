@@ -10,10 +10,14 @@ import sys
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
 
-# Problem and Source are always required.
-# Third field: Note OR Topic (at least one, non-empty).
-REQUIRED_FIELDS = ("Problem", "Source")
+from scripts.difficulty import normalize_difficulty  # noqa: E402
+
+# Problem, Source, and Difficulty are always required.
+# Fourth field: Note OR Topic (at least one, non-empty).
+REQUIRED_FIELDS = ("Problem", "Source", "Difficulty")
 THIRD_FIELD_ALTERNATIVES = ("Note", "Topic")
 
 # Matches any supported comment prefix followed by field: value
@@ -125,15 +129,25 @@ def validate_file(path: Path) -> list[str]:
 
     for field in REQUIRED_FIELDS:
         pattern = re.compile(HEADER_PATTERN.format(field=re.escape(field)), re.IGNORECASE)
-        found = any(
-            (m := pattern.match(line)) and m.group(1).strip()
-            for line in top_lines
-        )
-        if not found:
+        matched_val = None
+        for line in top_lines:
+            m = pattern.match(line)
+            if m and m.group(1).strip():
+                matched_val = m.group(1).strip()
+                break
+        if not matched_val:
             errors.append(
                 f"missing or empty '{field}:' header "
                 "(supported prefixes: #, //, --, /*, *, or <!--)"
             )
+        elif field == "Difficulty":
+            tier, _ = normalize_difficulty(matched_val)
+            if tier == "Unspecified":
+                errors.append(
+                    f"unrecognized 'Difficulty:' value '{matched_val}' - "
+                    "use Easy, Medium, Hard, or a valid platform rank (e.g. 7 kyu, Basic, Simple, 15%); "
+                    "see docs/DIFFICULTY_RANKING.md"
+                )
 
     # At least one of Note or Topic must be present and non-empty
     third_found = False
@@ -191,6 +205,7 @@ def main() -> int:
             "\nRequired header format (top of file):\n"
             "  # Problem: Two Sum\n"
             "  # Source: https://leetcode.com/problems/two-sum\n"
+            "  # Difficulty: Easy\n"
             "  # Topic: Hash Table, Arrays   <- OR  # Note: Used a dict for O(n) lookup"
         )
         return 1

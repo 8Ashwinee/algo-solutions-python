@@ -1,5 +1,6 @@
 # Problem: Sun Angle
 # Source: https://py.checkio.org/en/mission/sun-angle/
+# Difficulty: Simple
 # Topic: Math, String
 
 def sun_angle(time):

@@ -1,5 +1,6 @@
 # Problem: Clear Digits
 # Source: https://leetcode.com/problems/clear-digits/
+# Difficulty: Easy
 
 s = input("Enter the string: ")
 

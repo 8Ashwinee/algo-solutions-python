@@ -1,5 +1,6 @@
 # Problem: Valid Parentheses
 # Source: https://leetcode.com/problems/valid-parentheses/
+# Difficulty: Easy
 
 def valid_parenthesis(s):
 

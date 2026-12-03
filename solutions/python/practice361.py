@@ -1,5 +1,6 @@
 # Problem: Number of Islands
 # Source: https://leetcode.com/problems/number-of-islands/
+# Difficulty: Medium
 
 class Solution(object):
     def numIslands(self, grid):

@@ -1,5 +1,6 @@
 # Problem: Chain me
 # Source: https://www.codewars.com/kata/54fb853b2c8785dd5e000957
+# Difficulty: 7 kyu
 # Note: Applies a sequence of functions to an initial value, passing each function's output to the next.
 def chain(init_val, functions):
     x = init_val

@@ -1,5 +1,6 @@
 # Problem: Number Line Jumps
 # Source: https://www.hackerrank.com/challenges/kangaroo/problem
+# Difficulty: Easy
 # Note: Uses the difference in starting positions and jump distances to determine whether two kangaroos can meet at the same position after the same number of jumps.
 def kangaroo(x1, v1, x2, v2):
     if v1 == v2:

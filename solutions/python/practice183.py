@@ -1,5 +1,6 @@
 # Problem: Minimum Bit Flips to Convert Number
 # Source: https://leetcode.com/problems/minimum-bit-flips-to-convert-number/
+# Difficulty: Easy
 # Note: Counts the number of differing binary bits between start and goal to determine the minimum flips required.
 class Solution(object):
     def minBitFlips(self, start, goal):

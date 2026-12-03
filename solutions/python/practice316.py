@@ -1,5 +1,6 @@
 # Problem: Wildcard Matching
 # Source: https://leetcode.com/problems/wildcard-matching/
+# Difficulty: Hard
 # Note: Checks whether a string matches a pattern where '?' matches one character and '*' matches any sequence of characters.
 # Other sol
 class Solution:

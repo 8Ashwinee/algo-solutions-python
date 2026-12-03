@@ -1,5 +1,6 @@
 # Problem: Add Two Fractions
 # Source: https://www.geeksforgeeks.org/dsa/program-to-add-two-fractions/
+# Difficulty: Basic
 # Note: Adds fractions and returns simplified sum using Fraction
 from fractions import Fraction
 def add_fracs(*args):

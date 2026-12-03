@@ -1,5 +1,6 @@
 # Problem: Second Largest Distinct Number
 # Source: https://www.hackerrank.com/challenges/find-second-maximum-number-in-a-list/problem
+# Difficulty: Easy
 
 
 def second_largest(values):

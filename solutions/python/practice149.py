@@ -1,5 +1,6 @@
 # Problem: Count Pairs Whose Sum is Less than Target
 # Source: https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/
+# Difficulty: Easy
 # Note: Counts pairs of elements whose sum is strictly less than the target.
 
 class Solution(object):

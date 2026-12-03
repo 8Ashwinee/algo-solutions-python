@@ -1,5 +1,6 @@
 # Problem: Zigzag Conversion
 # Source: https://leetcode.com/problems/zigzag-conversion/
+# Difficulty: Medium
 # Topic: String
 # Status: ✅ Done
 

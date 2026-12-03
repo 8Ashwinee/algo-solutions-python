@@ -1,6 +1,7 @@
 /**
  * Problem: Maximum Subarray
  * Source: https://leetcode.com/problems/maximum-subarray/
+ * Difficulty: Medium
  * Note: Simple solution in C. Probably not the fastest though.
  */
 

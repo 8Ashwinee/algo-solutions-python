@@ -1,5 +1,6 @@
 # Problem: Reverse Bits
 # Source: https://leetcode.com/problems/reverse-bits/
+# Difficulty: Easy
 
 class Solution(object):
     def reverseBits(self, n):

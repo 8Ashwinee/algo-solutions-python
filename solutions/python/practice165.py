@@ -1,5 +1,6 @@
 # Problem: Subarray Sum Equals K
 # Source: https://leetcode.com/problems/subarray-sum-equals-k/
+# Difficulty: Medium
 # Note: Count earlier running totals that are exactly k below the current total.
 
 # My Solution

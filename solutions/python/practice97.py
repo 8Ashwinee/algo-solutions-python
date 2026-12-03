@@ -1,5 +1,6 @@
 # Problem: Beautiful Days at the Movies
 # Source: https://www.hackerrank.com/challenges/beautiful-days-at-the-movies/problem
+# Difficulty: Easy
 # Note: Counts numbers in a range whose difference from their reverse is divisible by a given divisor.
 st = int(input('Enter start: '))
 end = int(input('Enter end: '))

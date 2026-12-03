@@ -1,5 +1,6 @@
 # Problem: Decorators 2 - Name Directory
 # Source: https://www.hackerrank.com/challenges/decorators-2-name-directory/problem
+# Difficulty: Easy
 # Note: Sorts people by age and formats their names with Mr. or Ms. using a decorator.
 def person_lister(f):
     def inner(people):

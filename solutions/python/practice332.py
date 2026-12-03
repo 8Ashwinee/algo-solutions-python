@@ -1,5 +1,6 @@
 # Problem: Jumping on the Clouds
 # Source: https://www.hackerrank.com/challenges/jumping-on-the-clouds/problem
+# Difficulty: Easy
 
 def jumpingOnClouds(c):
     jumps = 0

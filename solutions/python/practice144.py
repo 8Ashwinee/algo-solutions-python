@@ -1,5 +1,6 @@
 # Problem: Array Partition
 # Source: https://leetcode.com/problems/array-partition/
+# Difficulty: Easy
 # Note: Maximizes the sum of minimum values across n pairs by sorting the array.
 
 class Solution(object):

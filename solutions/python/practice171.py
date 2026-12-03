@@ -1,5 +1,6 @@
 # Problem: Company Logo
 # Source: https://www.hackerrank.com/challenges/most-commons/problem
+# Difficulty: Medium
 # Note: Finds the three most frequent characters, sorting by descending frequency and alphabetical order for ties.
 
 from collections import Counter

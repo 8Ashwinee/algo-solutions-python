@@ -1,5 +1,6 @@
 # Problem: Remove Trailing Zeros From a String
 # Source: https://leetcode.com/problems/remove-trailing-zeros-from-a-string/
+# Difficulty: Easy
 # Note: Removes all consecutive '0' characters from the end of a numeric string while preserving zeros in the middle.
 class Solution:
     def removeTrailingZeros(self, num: str) -> str:

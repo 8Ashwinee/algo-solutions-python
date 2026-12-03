@@ -1,5 +1,6 @@
 # Problem: Electronics Shop
 # Source: https://www.hackerrank.com/challenges/electronics-shop/problem
+# Difficulty: Easy
 # Note: Finds the maximum combined price of one keyboard and one USB drive within the given budget.
 def getMoneySpent(keyboards, drives, b):
     prices = []

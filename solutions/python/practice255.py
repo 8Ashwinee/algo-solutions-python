@@ -1,5 +1,6 @@
 # Problem: Merge Intervals
 # Source: https://leetcode.com/problems/merge-intervals/
+# Difficulty: Medium
 # Note: Sorts intervals by starting value and merges overlapping intervals by updating the ending value of the last merged interval.
 def intervals(arr):
     arr = sorted(arr, key=lambda x: x[0])

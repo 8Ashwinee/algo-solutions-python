@@ -1,5 +1,6 @@
 # Problem: Minimum Distance to the Target Element
 # Source: https://leetcode.com/problems/minimum-distance-to-the-target-element/
+# Difficulty: Easy
 # Note: Finds the minimum absolute distance between start and an index containing target.
 class Solution(object):
     def getMinDistance(self, nums, target, start):

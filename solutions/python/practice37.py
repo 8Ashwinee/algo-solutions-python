@@ -1,5 +1,6 @@
 # Problem: Add Two Numbers
 # Source: https://leetcode.com/problems/add-two-numbers/
+# Difficulty: Medium
 # Note: Adds two numbers represented by reverse-order linked lists and returns their sum as a linked list.
 
 class ListNode:

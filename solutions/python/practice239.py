@@ -1,5 +1,6 @@
 # Problem: Decode XORed Array
 # Source: https://leetcode.com/problems/decode-xored-array/
+# Difficulty: Easy
 # Note: Reconstructs the original array by XORing each encoded element with the previously decoded element.
 class Solution(object):
     def decode(self, encoded, first):

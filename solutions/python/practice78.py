@@ -1,5 +1,6 @@
 # Problem: Sum of Digits / Digital Root
 # Source: https://www.codewars.com/kata/541c8630095125aba6000c00
+# Difficulty: 6 kyu
 # Note: Repeatedly sums the digits of a number until a single digit remains.
 # Description:
 # Given a positive integer, repeatedly sum its digits until you get a single digit.

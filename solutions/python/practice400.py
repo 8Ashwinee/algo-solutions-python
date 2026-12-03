@@ -1,5 +1,6 @@
 # Problem: Return pyramids
 # Source: https://www.codewars.com/kata/5803a6d8db07c59fff00015f
+# Difficulty: 7 kyu
 # Note: Generates an ASCII pyramid with n floors and a trailing newline.
 def pyramid(n):
     

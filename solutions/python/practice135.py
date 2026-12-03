@@ -1,5 +1,6 @@
 # Problem: Remove Duplicates from Sorted Array
 # Source: https://leetcode.com/problems/remove-duplicates-from-sorted-array/
+# Difficulty: Easy
 
 def remove_duplicates(arr):
     """Return the number of distinct values in a sorted array."""

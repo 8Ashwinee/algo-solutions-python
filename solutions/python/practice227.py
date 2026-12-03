@@ -1,5 +1,6 @@
 # Problem: Stressful Subject
 # Source: https://py.checkio.org/en/mission/stressful-subject/
+# Difficulty: Simple
 
 
 def is_stressful(subj: str) -> bool:

@@ -1,5 +1,6 @@
 # Problem: Vowel Recognition
 # Source: https://www.codewars.com/kata/5bed96b9a68c19d394000b1d
+# Difficulty: 6 kyu
 # Note: Calculates the total number of vowels across all possible substrings in linear time.
 
 def vowel_recognition(s):

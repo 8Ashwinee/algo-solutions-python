@@ -1,5 +1,6 @@
 # Problem: Alternating Characters
 # Source: https://www.hackerrank.com/challenges/alternating-characters/problem
+# Difficulty: Easy
 
 def alternatingCharacters(s):
     seen = []

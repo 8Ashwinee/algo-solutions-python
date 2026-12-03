@@ -1,5 +1,6 @@
 # Problem: Letter Combinations of a Phone Number
 # Source: https://leetcode.com/problems/letter-combinations-of-a-phone-number/
+# Difficulty: Medium
 # Topic: Backtracking, String
 
 def letter_combinations(digits):

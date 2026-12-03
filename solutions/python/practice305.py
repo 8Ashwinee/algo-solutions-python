@@ -1,5 +1,6 @@
 # Problem: Sum of All Odd Length Subarrays
 # Source: https://leetcode.com/problems/sum-of-all-odd-length-subarrays/
+# Difficulty: Easy
 # Note: Calculates the sum of all contiguous subarrays having odd lengths.
 class Solution:
     def sumOddLengthSubarrays(self, arr) -> int:

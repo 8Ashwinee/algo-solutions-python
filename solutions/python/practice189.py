@@ -1,5 +1,6 @@
 # Problem: Find Indices of Stable Mountains
 # Source: https://leetcode.com/problems/find-indices-of-stable-mountains/
+# Difficulty: Easy
 # Note: Finds indices where the immediately preceding mountain's height exceeds the given threshold.
 class Solution(object):
     def stableMountains(self, height, threshold):

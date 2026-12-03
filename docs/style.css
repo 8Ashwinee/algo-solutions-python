@@ -152,3 +152,40 @@ button {
         gap: var(--space-4);
     }
 }
+
+/* Difficulty badges */
+.diff-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px var(--space-2);
+    border-radius: var(--radius-control);
+    font-size: 0.75rem;
+    font-weight: 500;
+    line-height: 1.3;
+    border: 1px solid transparent;
+    white-space: nowrap;
+}
+
+.diff-easy {
+    color: var(--success);
+    background: var(--success-dim);
+    border-color: rgba(0, 196, 140, 0.35);
+}
+
+.diff-medium {
+    color: var(--warning);
+    background: var(--warning-dim);
+    border-color: rgba(255, 179, 0, 0.35);
+}
+
+.diff-hard {
+    color: #ff6b78;
+    background: var(--danger-dim);
+    border-color: rgba(255, 71, 87, 0.35);
+}
+
+.diff-unspecified {
+    color: var(--text-muted);
+    background: var(--bg-surface);
+    border-color: var(--border-hairline);
+}

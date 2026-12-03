@@ -1,5 +1,6 @@
 # Problem: Smallest Positive Missing
 # Source: https://www.geeksforgeeks.org/problems/missing-number-in-array1416/1
+# Difficulty: Easy
 # Note: Finds the smallest positive integer missing from an array after filtering non-positive values and sorting.
 class Solution:
     def missingNumber(self, arr):

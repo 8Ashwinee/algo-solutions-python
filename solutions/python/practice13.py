@@ -1,5 +1,6 @@
 # Problem: Permutation Sequence
 # Source: https://leetcode.com/problems/permutation-sequence/
+# Difficulty: Hard
 # Note: Solves the Permutation Sequence problem
 # Description:
 # The set [1, 2, 3, ..., n] contains a total of n! unique permutations.

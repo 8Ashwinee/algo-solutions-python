@@ -1,5 +1,6 @@
 # Problem: Even Fibonacci Numbers Sum
 # Source: https://projecteuler.net/problem=2
+# Difficulty: 1%
 
 def fibonacciEvenSum(limit):
     """Return the sum of even Fibonacci numbers not greater than limit."""

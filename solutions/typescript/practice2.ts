@@ -1,5 +1,6 @@
 ﻿// Problem: Two Sum
 // Source: https://leetcode.com/problems/two-sum/
+// Difficulty: Easy
 // Note: Use a Map to store seen values and find complements in one pass
 
 function twoSum(nums: number[], target: number): number[] {

@@ -1,5 +1,6 @@
 # Problem: Unique Paths
 # Source: https://leetcode.com/problems/unique-paths/
+# Difficulty: Medium
 # Note: Solves the Unique Paths problem
 # Description:
 # There is a robot on an m x n grid. The robot is initially located at the top-left corner

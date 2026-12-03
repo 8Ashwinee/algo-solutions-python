@@ -1,5 +1,6 @@
 # Problem: Equal Sides Of An Array
 # Source: https://www.codewars.com/kata/5679aa472b8f57fb8c000047
+# Difficulty: 6 kyu
 # Note: Finds the lowest index where the sum of elements to the left equals the sum of elements to the right.
 
 from math import floor

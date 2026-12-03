@@ -1,5 +1,6 @@
 # Problem: Find Pivot Index
 # Source: https://leetcode.com/problems/find-pivot-index/
+# Difficulty: Easy
 
 class Solution(object):
     def pivotIndex(self, nums):        

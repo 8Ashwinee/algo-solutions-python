@@ -1,5 +1,6 @@
 # Problem: Fair Rations
 # Source: https://www.hackerrank.com/challenges/fair-rations/problem
+# Difficulty: Easy
 
 def fairRations(B):
     count = 0

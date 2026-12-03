@@ -1,5 +1,6 @@
 # Problem: Minimum Distances
 # Source: https://www.hackerrank.com/challenges/minimum-distances/problem
+# Difficulty: Easy
 
 def minimumDistances(a):
     if len(set(a)) == len(a):

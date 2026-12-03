@@ -67,6 +67,14 @@ export function renderLanguageRail(store, railEl, activeLangs, multiOnly, multiC
     railEl.innerHTML = allBtn + langBtns + moreHtml + multiBtn;
 }
 
+export function renderDifficultyBadge(difficulty, difficultyLabel = "") {
+    const tier = difficulty || "Unspecified";
+    const cls = `diff-${tier.toLowerCase()}`;
+    const showNative = difficultyLabel && difficultyLabel.toLowerCase() !== tier.toLowerCase();
+    const text = showNative ? `${tier} (${difficultyLabel})` : tier;
+    return `<span class="diff-badge ${escapeHtml(cls)}">${escapeHtml(text)}</span>`;
+}
+
 export function renderActiveFilters(barEl, state, flagLabels) {
     const tags = [];
     for (const lang of state.languages) {
@@ -77,6 +85,9 @@ export function renderActiveFilters(barEl, state, flagLabels) {
     }
     for (const platform of state.platforms) {
         tags.push({ type: "platform", value: platform, label: platform });
+    }
+    for (const diff of state.difficulties) {
+        tags.push({ type: "difficulty", value: diff, label: diff });
     }
     for (const flag of state.flags) {
         tags.push({ type: "flag", value: flag, label: flagLabels[flag] || flag });
@@ -131,11 +142,17 @@ export function renderProblemsView(problems, containerEl) {
             sourceHtml = `<span class="source-redirect">${escapeHtml(group.platform)}</span>`;
         }
 
+        let diffHtml = "";
+        if (group.difficulty && group.difficulty !== "Unspecified") {
+            diffHtml = renderDifficultyBadge(group.difficulty, group.difficultyLabel);
+        }
+
         return `
             <article class="problem-row">
                 <div class="problem-main">
                     <div class="problem-title-line">
                         <a class="problem-title-link" href="${escapeHtml(problemPageHref(defaultPath))}">${escapeHtml(group.title)}</a>
+                        ${diffHtml}
                         ${sourceHtml}
                     </div>
                     ${noteHtml}
@@ -176,6 +193,7 @@ export function renderFilesView(files, containerEl) {
                         ${escapeHtml(getLanguageLabel(sol.language))}
                     </span>
                 </td>
+                <td>${renderDifficultyBadge(sol.difficulty, sol.difficultyLabel)}</td>
                 <td class="mono-cell">${escapeHtml(sol.filename)}</td>
                 <td class="mono-cell">${sol.lines}</td>
                 <td>${testHtml}</td>
@@ -192,6 +210,7 @@ export function renderFilesView(files, containerEl) {
                     <tr>
                         <th scope="col">Problem</th>
                         <th scope="col">Language</th>
+                        <th scope="col">Difficulty</th>
                         <th scope="col">File</th>
                         <th scope="col">Lines</th>
                         <th scope="col">Tests</th>

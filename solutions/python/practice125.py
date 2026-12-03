@@ -1,5 +1,6 @@
 # Problem: Add Two Numbers
 # Source: https://leetcode.com/problems/add-two-numbers/
+# Difficulty: Medium
 # Note: Adds two numbers represented by linked lists in reverse digit order.
 
 class Node:

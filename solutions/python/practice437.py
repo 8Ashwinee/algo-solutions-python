@@ -1,5 +1,6 @@
 # Problem: Common Child
 # Source: https://www.hackerrank.com/challenges/common-child/problem
+# Difficulty: Medium
 # Topic: Dynamic Programming, String
 # Status: ✅ Done
 

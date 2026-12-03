@@ -1,5 +1,6 @@
 # Problem: Smallest Even Multiple
 # Source: https://leetcode.com/problems/smallest-even-multiple/
+# Difficulty: Easy
 
 n = int(input("Enter a positive integer: "))
 

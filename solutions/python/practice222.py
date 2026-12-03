@@ -1,5 +1,6 @@
 # Problem: Sum of Odd Cubed Numbers
 # Source: https://www.codewars.com/kata/580dda86c40fa6c45f00028a
+# Difficulty: 7 kyu
 # Note: Returns the sum of cubed odd integers, or None if the array contains a non-integer value.
 def cube_odd(arr):
     res = 0

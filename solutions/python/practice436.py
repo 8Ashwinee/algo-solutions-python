@@ -1,5 +1,6 @@
 # Problem: Koko Eating Bananas
 # Source: https://leetcode.com/problems/koko-eating-bananas/
+# Difficulty: Medium
 # Topic: Binary Search, Arrays
 # Status: ✅ Done
 

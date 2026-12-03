@@ -1,5 +1,6 @@
 // Problem: Invert Binary Tree
 // Source: https://leetcode.com/problems/invert-binary-tree/
+// Difficulty: Easy
 // Topic: Tree, Recursion
 
 using namespace std;

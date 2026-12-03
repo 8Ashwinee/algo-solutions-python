@@ -1,5 +1,6 @@
 # Problem: Maximum Substrings With Distinct Start
 # Source: https://leetcode.com/problems/maximum-substrings-with-distinct-start/
+# Difficulty: Medium
 # Note: Finds the maximum number of substrings with distinct starting characters.
 class Solution(object):
     def maxDistinct(self, s):

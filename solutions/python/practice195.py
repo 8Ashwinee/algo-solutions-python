@@ -1,5 +1,6 @@
 # Problem: Bouncing Balls
 # Source: https://www.codewars.com/kata/5544c7a5cb454edb3c000047
+# Difficulty: 6 kyu
 # Note: Counts how many times a bouncing ball passes a window, considering the initial fall and subsequent rebounds.
 def bouncing_ball(h, bounce, window):
     """Return how many times a bouncing ball is seen from window, or -1 if invalid."""

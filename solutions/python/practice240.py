@@ -1,5 +1,6 @@
 # Problem: Design Parking System
 # Source: https://leetcode.com/problems/design-parking-system/
+# Difficulty: Easy
 # Note: Tracks available parking spaces for each car type and decrements the corresponding count when a car parks successfully.
 class ParkingSystem(object):
 

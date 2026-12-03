@@ -1,5 +1,6 @@
 # Problem: Rotate List
 # Source: https://leetcode.com/problems/rotate-list/
+# Difficulty: Medium
 # Note: Solves the Rotate List problem
 # Time: O(n), Space: O(1)
 # Description:

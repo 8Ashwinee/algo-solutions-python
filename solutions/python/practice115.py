@@ -1,5 +1,6 @@
 # Problem: Most Frequent Even Element
 # Source: https://leetcode.com/problems/most-frequent-even-element/
+# Difficulty: Easy
 
 n = int(input('Enter the number of integers: '))
 print(f'Enter {n} integers:')

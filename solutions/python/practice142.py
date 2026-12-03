@@ -1,5 +1,6 @@
 # Problem: Majority Element
 # Source: https://www.geeksforgeeks.org/problems/majority-element-1587115620/1
+# Difficulty: Medium
 # Note: Finds the element occurring more than half the size of the array.
 
 arr = list(map(int, input().split()))

@@ -1,5 +1,6 @@
 # Problem: Squares of a Sorted Array
 # Source: https://leetcode.com/problems/squares-of-a-sorted-array/
+# Difficulty: Easy
 # Note: Squares each element of a sorted array and returns the squared values in ascending order using two pointers.
 class Solution(object):
     def sortedSquares(self, nums):

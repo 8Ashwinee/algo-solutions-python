@@ -1,5 +1,6 @@
 // Problem: Merge Intervals
 // Source: https://leetcode.com/problems/merge-intervals/
+// Difficulty: Medium
 // Topic: Arrays, Sorting
 // Status: IN PROGRESS
 

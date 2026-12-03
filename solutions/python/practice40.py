@@ -1,5 +1,6 @@
 # Problem: Create Phone Number
 # Source: https://www.codewars.com/kata/525f50e3b73515a6db000b83
+# Difficulty: 6 kyu
 # Note: Formats an array of 10 integers into phone number format (XXX) XXX-XXXX
 #
 # Description:

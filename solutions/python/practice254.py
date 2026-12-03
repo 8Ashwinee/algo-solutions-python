@@ -1,5 +1,6 @@
 # Problem: Coin Change (Minimum Coins)
 # Source: https://leetcode.com/problems/coin-change/
+# Difficulty: Medium
 
 def change(n):
     coins = [50, 20, 10, 5, 1]

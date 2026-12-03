@@ -1,5 +1,6 @@
 # Problem: Uncommon Words from Two Sentences
 # Source: https://leetcode.com/problems/uncommon-words-from-two-sentences/
+# Difficulty: Easy
 # Note: Combines both sentences, counts each word using Counter, and returns words that appear exactly once across both sentences.
 from collections import Counter
 class Solution(object):

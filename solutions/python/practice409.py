@@ -1,5 +1,6 @@
 # Problem: Valid Parentheses
 # Source: https://leetcode.com/problems/valid-parentheses/
+# Difficulty: Easy
 # Note: Use a stack to match each closing bracket with the latest unmatched opening bracket
 # Time: O(n), Space: O(n)
 

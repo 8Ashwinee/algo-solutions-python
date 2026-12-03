@@ -1,5 +1,6 @@
 # Problem: Container With Most Water
 # Source: https://leetcode.com/problems/container-with-most-water/
+# Difficulty: Medium
 # Note: Two pointers from both ends; always move the shorter wall inward, because moving the taller one can never give a larger area.
 # Status: ✅ Done
 

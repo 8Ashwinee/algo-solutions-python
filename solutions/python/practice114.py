@@ -1,5 +1,6 @@
 # Problem: Check If All A's Appears Before All B's
 # Source: https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/
+# Difficulty: Easy
 
 s = input('Enter the string: ')
 

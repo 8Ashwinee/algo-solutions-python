@@ -1,5 +1,6 @@
 # Problem: Length of Last Word
 # Source: https://leetcode.com/problems/length-of-last-word/
+# Difficulty: Easy
 # Note: Split the string on whitespace and return the length of the last word (O(n) time).
 
 def get_length(s):

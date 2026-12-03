@@ -1,5 +1,6 @@
 # Problem: Shuffle String
 # Source: https://leetcode.com/problems/shuffle-string/
+# Difficulty: Easy
 # Note: Restores a string by placing each character at its corresponding index.
 
 class Solution(object):

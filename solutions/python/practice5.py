@@ -1,5 +1,6 @@
 # Problem: Spiral Matrix
 # Source: https://leetcode.com/problems/spiral-matrix/
+# Difficulty: Medium
 # Note: Solves the Spiral Matrix problem
 # Topic: arrays, simulation
 # Description:

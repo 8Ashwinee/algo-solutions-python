@@ -1,5 +1,6 @@
 # Problem: Sequence Equation
 # Source: https://www.hackerrank.com/challenges/permutation-equation/problem
+# Difficulty: Easy
 # Note: Finds the position of each value and then the position of that position in the given permutation.
 def permutationEquation(p):
     res = []

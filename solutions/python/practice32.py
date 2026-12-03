@@ -1,5 +1,6 @@
 # Problem: Best Time to Buy and Sell Stock
 # Source: https://leetcode.com/problems/best-time-to-buy-and-sell-stock/
+# Difficulty: Easy
 # Note: Solves the Best Time to Buy and Sell Stock problem
 # Description:
 # You are given an array prices where prices[i] is the price of a given stock on the ith day.

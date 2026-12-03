@@ -1,5 +1,6 @@
 # Problem: XOR Operation in an Array
 # Source: https://leetcode.com/problems/xor-operation-in-an-array/
+# Difficulty: Easy
 # Note: Creates an array using start + 2 * i and returns the XOR of all its elements.
 
 class Solution(object):

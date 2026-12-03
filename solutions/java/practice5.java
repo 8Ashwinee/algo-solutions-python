@@ -1,5 +1,6 @@
 // Problem: Binary Search
 // Source: https://leetcode.com/problems/binary-search/
+// Difficulty: Easy
 // Topic: Binary Search, Arrays
 // Time Complexity: O(log n)
 

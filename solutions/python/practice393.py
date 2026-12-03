@@ -1,5 +1,6 @@
 # Problem: Tic-Tac-Toe Checker
 # Source: https://www.codewars.com/kata/tic-tac-toe-checker
+# Difficulty: 5 kyu
 
 def is_solved(board):
     if len(set(board[0])) == 1 and board[0][0] != 0:

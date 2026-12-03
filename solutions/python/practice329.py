@@ -1,5 +1,6 @@
 # Problem: Print in Order
 # Source: https://leetcode.com/problems/print-in-order/
+# Difficulty: Easy
 
 
 from threading import Event

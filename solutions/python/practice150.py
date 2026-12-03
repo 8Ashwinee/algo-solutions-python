@@ -1,5 +1,6 @@
 # Problem: Count Asterisks
 # Source: https://leetcode.com/problems/count-asterisks/
+# Difficulty: Easy
 # Note: Counts asterisks outside pairs of vertical bars.
 
 class Solution(object):

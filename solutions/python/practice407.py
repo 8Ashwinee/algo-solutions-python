@@ -1,5 +1,6 @@
 # Problem: Word Ladder
 # Source: https://leetcode.com/problems/word-ladder/
+# Difficulty: Hard
 
 from collections import deque
 

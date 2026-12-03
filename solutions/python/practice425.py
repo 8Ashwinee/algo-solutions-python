@@ -1,5 +1,6 @@
 # Problem: Minimum Window Substring
 # Source: https://leetcode.com/problems/minimum-window-substring/
+# Difficulty: Hard
 # Topic: Sliding Window, Hash Map
 # Status: ✅ Done
 

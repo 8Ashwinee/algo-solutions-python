@@ -1,5 +1,6 @@
 // Problem: Move Zeroes
 // Source: https://leetcode.com/problems/move-zeroes/
+// Difficulty: Easy
 // Topic: Two Pointers, Arrays
 // Status: Done
 

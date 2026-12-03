@@ -1,5 +1,6 @@
 # Problem: Maximum Subarray
 # Source: https://leetcode.com/problems/maximum-subarray/
+# Difficulty: Medium
 
 class Solution:
     def maxSubArray(self, nums) -> int:

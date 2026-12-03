@@ -1,5 +1,6 @@
 // Problem: Two Sum
 // Source: https://leetcode.com/problems/two-sum/
+// Difficulty: Easy
 // Note: Use a hash map to store seen values and find complements in one pass
 
 import java.util.HashMap;

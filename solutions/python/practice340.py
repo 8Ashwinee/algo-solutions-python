@@ -1,5 +1,6 @@
 # Problem: Spiral Matrix II
 # Source: https://leetcode.com/problems/spiral-matrix-ii/
+# Difficulty: Medium
 
 class Solution(object):
     def generateMatrix(self, n):

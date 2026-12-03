@@ -1,5 +1,6 @@
 # Problem: Matrix Diagonal Sum
 # Source: https://leetcode.com/problems/matrix-diagonal-sum/
+# Difficulty: Easy
 # Note: Calculates sum of primary and secondary matrix diagonals
 class Solution(object):
     def diagonalSum(self, mat):

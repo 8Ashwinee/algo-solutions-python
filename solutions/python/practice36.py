@@ -1,5 +1,6 @@
 # Problem: Frequency Sorting
 # Source: https://py.checkio.org/mission/frequency-sorting/
+# Difficulty: Simple+
 # Note: Groups numbers by decreasing frequency, sorting numbers in ascending order when their frequencies are equal.
 
 from collections.abc import Iterable

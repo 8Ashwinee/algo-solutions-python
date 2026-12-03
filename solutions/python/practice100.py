@@ -1,5 +1,6 @@
 # Problem: A Number After a Double Reversal
 # Source: https://leetcode.com/problems/a-number-after-a-double-reversal/
+# Difficulty: Easy
 # Note: Reverse the decimal digits twice and compare the result with the original number.
 
 #Checks whether an integer remains the same after reversing its digits twice.

@@ -106,12 +106,14 @@ if __name__ == "__main__":
 Every solution file must start with a header comment at the very top that includes:
 1. **Problem:** The name of the problem.
 2. **Source:** A direct link to the problem (LeetCode, Codewars, HackerRank, CheckiO, GeeksforGeeks, etc.).
-3. **Note** or **Topic:** Either a short note about your approach, or the topic/category tags — at least one of the two.
+3. **Difficulty:** The problem's difficulty from its origin platform (e.g. `Easy`, `Medium`, `Hard`, `7 kyu`, `Basic`). See the [Difficulty Ranking Approach](docs/DIFFICULTY_RANKING.md) for how platform scales normalize.
+4. **Note** or **Topic:** Either a short note about your approach, or the topic/category tags — at least one of the two.
 
 ### Python Example (`#`):
 ```python
 # Problem: Two Sum
 # Source: https://leetcode.com/problems/two-sum
+# Difficulty: Easy
 # Topic: Hash Table, Arrays
 ```
 
@@ -119,6 +121,7 @@ Or with Note instead:
 ```python
 # Problem: Two Sum
 # Source: https://leetcode.com/problems/two-sum
+# Difficulty: Easy
 # Note: Used a dictionary for O(n) lookup
 ```
 
@@ -126,6 +129,7 @@ Or with Note instead:
 ```javascript
 // Problem: Two Sum
 // Source: https://leetcode.com/problems/two-sum
+// Difficulty: Easy
 // Topic: Hash Table, Arrays
 ```
 

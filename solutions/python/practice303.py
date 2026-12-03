@@ -1,5 +1,6 @@
 # Problem: Minimum Average of Smallest and Largest Elements
 # Source: https://leetcode.com/problems/minimum-average-of-smallest-and-largest-elements/
+# Difficulty: Easy
 # Note: Pairs the smallest and largest elements, calculates their averages, and returns the minimum average.
 class Solution(object):
     def minimumAverage(self, nums):

@@ -1,5 +1,6 @@
 # Problem: Find Common Characters
 # Source: https://leetcode.com/problems/find-common-characters/
+# Difficulty: Easy
 # Note: Finds characters common to all strings, including duplicates, using character frequency counting.
 # My solution
 from collections import Counter
