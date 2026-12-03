@@ -1,5 +1,6 @@
 # Problem: Sort an array containing 0s, 1s and 2s
-# Source: GeeksforGeeks, Sort an array of 0s, 1s and 2s
+# Source: https://www.geeksforgeeks.org/dsa/sort-an-array-of-0s-1s-and-2s/
+# Difficulty: Medium
 # Note: Sort the values in ascending order and cover edge cases with assertions.
 
 def sort012(arr):

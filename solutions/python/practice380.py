@@ -1,5 +1,6 @@
 # Problem: Valid Phone Number
-# Source:
+# Source: https://www.codewars.com/kata/525f47c79f2f25a4db000025
+# Difficulty: 6 kyu
 # Note: Validates phone number string format using regex
 import re
 def valid_phone_number(phone_number):
