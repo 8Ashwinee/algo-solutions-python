@@ -22,9 +22,9 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFICULTY_RANKING.md)).
 
 - **Easy**: 253
-- **Medium**: 152
+- **Medium**: 153
 - **Hard**: 23
-- **Unspecified**: 42
+- **Unspecified**: 41
 
 ## Array
 
@@ -532,7 +532,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Time Delta | python | Medium | [practice203.py](solutions/python/practice203.py) | Complete |
 | Time Limit Validator | python | Unspecified | [practice77.py](solutions/python/practice77.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Title Case | python | Medium (6 kyu) | [practice215.py](solutions/python/practice215.py) | Complete |
-| Tribonacci Sequence | python | Unspecified | [practice431.py](solutions/python/practice431.py) | Incomplete Header (Difficulty (missing)) |
+| Tribonacci Sequence | python | Medium (6 kyu) | [practice431.py](solutions/python/practice431.py) | Complete |
 | Truncate Sentence | python | Easy | [practice179.py](solutions/python/practice179.py) | Complete |
 | Valid Braces | python | Medium (6 kyu) | [practice197.py](solutions/python/practice197.py) | Complete |
 | Valid Sudoku | python | Medium | [practice362.py](solutions/python/practice362.py) | Incomplete Header (Note or Topic (missing)) |
@@ -544,7 +544,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 126
+**Total needing attention:** 125
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -647,7 +647,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Rank Records | python | [practice418.py](solutions/python/practice418.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Sum of Even and Odd Numbers | python | [practice419.py](solutions/python/practice419.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Sum of Multiples of 3 and 5 | python | [practice42.py](solutions/python/practice42.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
-| Tribonacci Sequence | python | [practice431.py](solutions/python/practice431.py) | Incomplete Header (Difficulty (missing)) |
 | Rotate List by N Steps | python | [practice47.py](solutions/python/practice47.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | String Unscrambling | python | [practice48.py](solutions/python/practice48.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Singly Linked List Implementation | python | [practice49.py](solutions/python/practice49.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
