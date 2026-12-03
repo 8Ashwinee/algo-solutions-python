@@ -7685,14 +7685,14 @@
     "problemKey": "src:codewars.com/kata/556deca17c460c907e00000a",
     "source": "https://www.codewars.com/kata/556deca17c460c907e00000a",
     "platform": "Codewars",
-    "difficulty": "Unspecified",
-    "difficultyLabel": "",
+    "difficulty": "Medium",
+    "difficultyLabel": "6 kyu",
     "topics": [
       "Sequences",
       "Math"
     ],
     "note": "",
-    "lines": 15,
+    "lines": 16,
     "hasTest": true,
     "testPath": "tests/python/test_practice431.py",
     "path": "solutions/python/practice431.py"
